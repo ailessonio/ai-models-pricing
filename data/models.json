@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-11-30T13:38:20.370Z",
-  "modelCount": 463,
-  "paidModelCount": 450,
+  "updatedAt": "2026-12-01T21:01:46.412Z",
+  "modelCount": 460,
+  "paidModelCount": 446,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -85,9 +85,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.6e-8,
-      "outputPrice": 5e-7,
-      "maxCompletionTokens": 943718
+      "inputPrice": 2e-8,
+      "outputPrice": 2e-7,
+      "maxCompletionTokens": 384000
     },
     {
       "id": "~deepseek/deepseek-pro-latest",
@@ -101,7 +101,7 @@
         "text"
       ],
       "inputPrice": 9.99e-8,
-      "outputPrice": 0.000005,
+      "outputPrice": 0.0000044,
       "maxCompletionTokens": 393216
     },
     {
@@ -117,6 +117,25 @@
       ],
       "inputPrice": 4.56e-8,
       "outputPrice": 2.7e-7,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "created": 1796076156,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
       "maxCompletionTokens": 943718
     },
     {
@@ -139,6 +158,44 @@
       "maxCompletionTokens": 943718
     },
     {
+      "id": "~google/gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "created": 1796076157,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.0000015,
+      "outputPrice": 0.0000075,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "created": 1796075579,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000003,
+      "outputPrice": 0.000015,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "~google/gemini-pro-latest",
       "name": "Google: Gemini Pro Latest",
       "created": 1777318451,
@@ -153,8 +210,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000002,
-      "outputPrice": 0.00001,
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
       "maxCompletionTokens": 943718
     },
     {
@@ -172,6 +229,23 @@
       ],
       "inputPrice": 1.453e-7,
       "outputPrice": 0.0000122894,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "created": 1796047803,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 2.403e-7,
+      "outputPrice": 0.0000081523,
       "maxCompletionTokens": 943718
     },
     {
@@ -920,23 +994,6 @@
       "maxCompletionTokens": 64000
     },
     {
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-      "created": 1759161676,
-      "contextLength": 1000000,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.0000015,
-      "outputPrice": 0.0000075,
-      "maxCompletionTokens": 64000
-    },
-    {
       "id": "anthropic/claude-sonnet-4.6",
       "name": "Anthropic: Claude Sonnet 4.6",
       "created": 1771342990,
@@ -1403,8 +1460,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.88188e-7,
-      "outputPrice": 0.0000015069,
+      "inputPrice": 8.34944e-7,
+      "outputPrice": 0.0000015369,
       "maxCompletionTokens": 393216
     },
     {
@@ -1418,9 +1475,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9.99e-8,
-      "outputPrice": 0.000005,
-      "maxCompletionTokens": 393216
+      "inputPrice": 1.11e-7,
+      "outputPrice": 0.0000043,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -1450,9 +1507,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 6e-7,
-      "maxCompletionTokens": 393216
+      "inputPrice": 2e-8,
+      "outputPrice": 2e-7,
+      "maxCompletionTokens": 384000
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1520,25 +1577,6 @@
       "maxCompletionTokens": 943718
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "created": 1750172488,
-      "contextLength": 1048576,
-      "inputModalities": [
-        "file",
-        "image",
-        "text",
-        "audio",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 3e-7,
-      "outputPrice": 0.0000025,
-      "maxCompletionTokens": 65535
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
       "created": 1759870431,
@@ -1573,25 +1611,6 @@
       "inputPrice": 1e-7,
       "outputPrice": 4e-7,
       "maxCompletionTokens": 65535
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "created": 1750169544,
-      "contextLength": 1048576,
-      "inputModalities": [
-        "text",
-        "image",
-        "file",
-        "audio",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.00000125,
-      "outputPrice": 0.00001,
-      "maxCompletionTokens": 65536
     },
     {
       "id": "google/gemini-2.5-pro-preview",
@@ -2053,8 +2072,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000002,
-      "outputPrice": 0.00001,
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
       "maxCompletionTokens": 943718
     },
     {
@@ -2072,8 +2091,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000001,
-      "outputPrice": 0.000005,
+      "inputPrice": 0.000002,
+      "outputPrice": 0.00001,
       "maxCompletionTokens": 943718
     },
     {
@@ -2091,8 +2110,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000002,
-      "outputPrice": 0.00001,
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
       "maxCompletionTokens": 943718
     },
     {
@@ -2110,8 +2129,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000001,
-      "outputPrice": 0.000005,
+      "inputPrice": 0.000002,
+      "outputPrice": 0.00001,
       "maxCompletionTokens": 943718
     },
     {
@@ -2287,8 +2306,8 @@
         "text"
       ],
       "inputPrice": 8e-8,
-      "outputPrice": 1.6e-7,
-      "maxCompletionTokens": 16384
+      "outputPrice": 4.5e-7,
+      "maxCompletionTokens": 117964
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -2302,9 +2321,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4e-8,
-      "outputPrice": 5e-8,
-      "maxCompletionTokens": 117964
+      "inputPrice": 5e-8,
+      "outputPrice": 1e-7,
+      "maxCompletionTokens": 16384
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -2484,6 +2503,22 @@
       "inputPrice": 7.5e-8,
       "outputPrice": 2.25e-7,
       "maxCompletionTokens": 262144
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "created": 1795589560,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 5e-7,
+      "outputPrice": 0.000001,
+      "maxCompletionTokens": 32768
     },
     {
       "id": "inclusionai/ling-3.2-flash",
@@ -3001,8 +3036,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 6e-7,
+      "inputPrice": 7.5e-8,
+      "outputPrice": 3e-7,
       "maxCompletionTokens": 524288
     },
     {
@@ -3393,38 +3428,6 @@
       "maxCompletionTokens": 26214
     },
     {
-      "id": "moondream/moondream3-preview",
-      "name": "Moondream: Moondream 3 Preview",
-      "created": 1792102385,
-      "contextLength": 32000,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 3e-7,
-      "outputPrice": 0.0000025,
-      "maxCompletionTokens": 4096
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream: Moondream 3.1",
-      "created": 1792102373,
-      "contextLength": 32000,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 3e-7,
-      "outputPrice": 0.0000025,
-      "maxCompletionTokens": 4096
-    },
-    {
       "id": "moonshotai/kimi-k2-0905",
       "name": "MoonshotAI: Kimi K2 0905",
       "created": 1757021147,
@@ -3483,8 +3486,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-7,
-      "outputPrice": 0.000003,
+      "inputPrice": 6.3e-7,
+      "outputPrice": 0.0000035,
       "maxCompletionTokens": 235929
     },
     {
@@ -3631,54 +3634,6 @@
       "maxCompletionTokens": 235929
     },
     {
-      "id": "nex-agi/nex-n2.5-mini",
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "created": 1788890061,
-      "contextLength": 262144,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 2.5e-8,
-      "outputPrice": 1e-7,
-      "maxCompletionTokens": 235929
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "created": 1788890050,
-      "contextLength": 262144,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 7.5e-8,
-      "outputPrice": 2.5e-7,
-      "maxCompletionTokens": 235929
-    },
-    {
-      "id": "nex-agi/nex-n2.6",
-      "name": "Nex AGI: Nex-N2.6",
-      "created": 1794282379,
-      "contextLength": 262144,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 1.2e-7,
-      "outputPrice": 4e-7,
-      "maxCompletionTokens": 235929
-    },
-    {
       "id": "nousresearch/hermes-4-405b",
       "name": "Nous: Hermes 4 405B",
       "created": 1756235463,
@@ -3815,8 +3770,8 @@
         "text"
       ],
       "inputPrice": 1.5e-7,
-      "outputPrice": 4.5e-7,
-      "maxCompletionTokens": 131072
+      "outputPrice": 4.7e-7,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -4167,24 +4122,6 @@
       ],
       "inputPrice": 0.00001,
       "outputPrice": 0.00001,
-      "maxCompletionTokens": 128000
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "created": 1760624583,
-      "contextLength": 400000,
-      "inputModalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "outputModalities": [
-        "image",
-        "text"
-      ],
-      "inputPrice": 0.0000025,
-      "outputPrice": 0.000002,
       "maxCompletionTokens": 128000
     },
     {
@@ -4809,8 +4746,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000004,
-      "outputPrice": 0.00002,
+      "inputPrice": 0.000005,
+      "outputPrice": 0.00003,
       "maxCompletionTokens": 128000
     },
     {
@@ -4826,8 +4763,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000004,
-      "outputPrice": 0.00002,
+      "inputPrice": 0.000005,
+      "outputPrice": 0.00003,
       "maxCompletionTokens": 128000
     },
     {
@@ -4843,8 +4780,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000002,
-      "outputPrice": 0.00001,
+      "inputPrice": 0.0000025,
+      "outputPrice": 0.000015,
       "maxCompletionTokens": 128000
     },
     {
@@ -4860,8 +4797,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000002,
-      "outputPrice": 0.00001,
+      "inputPrice": 0.0000025,
+      "outputPrice": 0.000015,
       "maxCompletionTokens": 128000
     },
     {
@@ -5500,8 +5437,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-8,
-      "outputPrice": 3e-7,
+      "inputPrice": 1.7e-7,
+      "outputPrice": 3.6e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -5530,8 +5467,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-8,
-      "outputPrice": 3e-7,
+      "inputPrice": 1.7e-7,
+      "outputPrice": 3.6e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6533,9 +6470,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-7,
+      "inputPrice": 2.5e-7,
       "outputPrice": 0.000001,
-      "maxCompletionTokens": 943718
+      "maxCompletionTokens": 131072
     },
     {
       "id": "rekaai/reka-edge",
@@ -6697,21 +6634,6 @@
       "maxCompletionTokens": 7372
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "created": 1724803200,
-      "contextLength": 131072,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 8.5e-7,
-      "outputPrice": 8.5e-7,
-      "maxCompletionTokens": 16384
-    },
-    {
       "id": "scaledown/extract",
       "name": "ScaleDown: Extract",
       "created": 1791893351,
@@ -6746,6 +6668,21 @@
       "maxCompletionTokens": 4000
     },
     {
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "created": 1796133865,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "maxCompletionTokens": 900000
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
       "created": 1779985069,
@@ -6763,9 +6700,9 @@
       "maxCompletionTokens": 230400
     },
     {
-      "id": "stepfun/step-5-preview",
-      "name": "StepFun: Step 5 Preview",
-      "created": 1791462849,
+      "id": "stepfun/step-5",
+      "name": "StepFun: Step 5",
+      "created": 1796019325,
       "contextLength": 1000000,
       "inputModalities": [
         "text",
@@ -6778,6 +6715,23 @@
       "inputPrice": 0.000001,
       "outputPrice": 0.0000027,
       "maxCompletionTokens": 64000
+    },
+    {
+      "id": "stepfun/step-5-preview",
+      "name": "StepFun: Step 5 Preview",
+      "created": 1791462849,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000001,
+      "outputPrice": 0.0000027,
+      "maxCompletionTokens": 32768
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -6835,8 +6789,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.32e-7,
-      "outputPrice": 5.28e-7,
+      "inputPrice": 8.25e-8,
+      "outputPrice": 3.3e-7,
       "maxCompletionTokens": 128000
     },
     {
@@ -6867,8 +6821,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.5e-8,
-      "outputPrice": 1.405e-7,
+      "inputPrice": 7e-8,
+      "outputPrice": 2.81e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6882,8 +6836,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.34e-7,
-      "outputPrice": 0.000002501,
+      "inputPrice": 7.506e-7,
+      "outputPrice": 0.0000022509,
       "maxCompletionTokens": 64000
     },
     {
@@ -7509,7 +7463,7 @@
         "text"
       ],
       "inputPrice": 7e-9,
-      "outputPrice": 0.0000068,
+      "outputPrice": 0.0000058,
       "maxCompletionTokens": 943718
     },
     {
