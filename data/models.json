@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-04T04:15:19.289Z",
-  "modelCount": 459,
-  "paidModelCount": 444,
+  "updatedAt": "2026-12-05T11:56:05.831Z",
+  "modelCount": 463,
+  "paidModelCount": 447,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -116,7 +116,7 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.188e-7,
+      "inputPrice": 1.307e-7,
       "outputPrice": 0.0000044,
       "maxCompletionTokens": 393216
     },
@@ -131,9 +131,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.488e-8,
-      "outputPrice": 1.3464e-7,
-      "maxCompletionTokens": 131072
+      "inputPrice": 4.58e-8,
+      "outputPrice": 2.7e-7,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -551,8 +551,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-7,
-      "outputPrice": 0.0000025,
+      "inputPrice": 3.3e-7,
+      "outputPrice": 0.00000275,
       "maxCompletionTokens": 65535
     },
     {
@@ -617,21 +617,6 @@
       "inputPrice": 8e-7,
       "outputPrice": 0.0000032,
       "maxCompletionTokens": 5120
-    },
-    {
-      "id": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "created": 1729555200,
-      "contextLength": 32768,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.0000025,
-      "outputPrice": 0.000005,
-      "maxCompletionTokens": 4096
     },
     {
       "id": "anthropic/claude-fable-5",
@@ -801,6 +786,57 @@
       ],
       "inputPrice": 5e-8,
       "outputPrice": 2.5e-7,
+      "maxCompletionTokens": 128000
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "created": 1793287254,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.00001,
+      "outputPrice": 0.00005,
+      "maxCompletionTokens": 128000
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "created": 1793287252,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.00001,
+      "outputPrice": 0.00005,
+      "maxCompletionTokens": 128000
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "created": 1794189415,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000008,
+      "outputPrice": 0.00004,
       "maxCompletionTokens": 128000
     },
     {
@@ -1434,8 +1470,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.6e-7,
-      "outputPrice": 3.8e-7,
+      "inputPrice": 2.59e-7,
+      "outputPrice": 8e-7,
       "maxCompletionTokens": 147456
     },
     {
@@ -1479,8 +1515,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.3e-7,
-      "outputPrice": 2.3e-7,
+      "inputPrice": 4.58e-8,
+      "outputPrice": 2.7e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -1525,8 +1561,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6.4403e-7,
-      "outputPrice": 0.0000015792,
+      "inputPrice": 3.2124e-7,
+      "outputPrice": 0.0000015286,
       "maxCompletionTokens": 393216
     },
     {
@@ -1540,7 +1576,7 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.188e-7,
+      "inputPrice": 1.307e-7,
       "outputPrice": 0.0000044,
       "maxCompletionTokens": 393216
     },
@@ -1556,7 +1592,7 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5.05e-8,
+      "inputPrice": 5.03e-8,
       "outputPrice": 4.8e-7,
       "maxCompletionTokens": 943718
     },
@@ -2419,8 +2455,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.65e-8,
-      "outputPrice": 2.55e-7,
+      "inputPrice": 6.75e-8,
+      "outputPrice": 2.25e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -2512,16 +2548,16 @@
       "id": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
       "created": 1688256000,
-      "contextLength": 8192,
+      "contextLength": 4096,
       "inputModalities": [
         "text"
       ],
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-7,
-      "outputPrice": 5e-7,
-      "maxCompletionTokens": 7372
+      "inputPrice": 8e-8,
+      "outputPrice": 1.1e-7,
+      "maxCompletionTokens": 3686
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -2581,8 +2617,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-8,
-      "outputPrice": 2.25e-7,
+      "inputPrice": 3e-7,
+      "outputPrice": 9e-7,
       "maxCompletionTokens": 262144
     },
     {
@@ -2706,21 +2742,6 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "maxCompletionTokens": 8192
-    },
-    {
-      "id": "mancer/weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "created": 1690934400,
-      "contextLength": 8000,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 3e-7,
-      "outputPrice": 5e-7,
-      "maxCompletionTokens": 6000
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
@@ -2861,9 +2882,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.5e-7,
-      "outputPrice": 0.0000011,
-      "maxCompletionTokens": 117964
+      "inputPrice": 3e-7,
+      "outputPrice": 0.0000012,
+      "maxCompletionTokens": 16384
     },
     {
       "id": "meta/muse-glimmer-30b:batch",
@@ -3101,8 +3122,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-8,
-      "outputPrice": 3e-7,
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
       "maxCompletionTokens": 524288
     },
     {
@@ -3537,8 +3558,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6.5e-7,
-      "outputPrice": 0.00000341,
+      "inputPrice": 9.5e-7,
+      "outputPrice": 0.000004,
       "maxCompletionTokens": 235929
     },
     {
@@ -3571,7 +3592,7 @@
         "text"
       ],
       "inputPrice": 1.92e-7,
-      "outputPrice": 0.000016,
+      "outputPrice": 0.0000159,
       "maxCompletionTokens": 943718
     },
     {
@@ -3797,7 +3818,7 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "created": 1786452751,
-      "contextLength": 1048576,
+      "contextLength": 262144,
       "inputModalities": [
         "text"
       ],
@@ -4700,6 +4721,22 @@
       "maxCompletionTokens": 128000
     },
     {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "created": 1793287256,
+      "contextLength": 400000,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.0000125,
+      "outputPrice": 0.000075,
+      "maxCompletionTokens": 128000
+    },
+    {
       "id": "openai/gpt-5.6-luna",
       "name": "OpenAI: GPT-5.6 Luna",
       "created": 1783590864,
@@ -5441,8 +5478,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-8,
-      "outputPrice": 1.87e-7,
+      "inputPrice": 9e-8,
+      "outputPrice": 3.6e-7,
       "maxCompletionTokens": 117964
     },
     {
@@ -6175,8 +6212,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.2e-7,
-      "outputPrice": 9e-7,
+      "inputPrice": 1.14e-7,
+      "outputPrice": 8.56e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6413,6 +6450,23 @@
       "maxCompletionTokens": 131072
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "created": 1796350868,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 6e-8,
+      "outputPrice": 3.6e-7,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "qwen/qwen4-max",
       "name": "Qwen: Qwen4 Max",
       "created": 1794795526,
@@ -6541,16 +6595,16 @@
       "id": "ricursiveai/ripple-65b-preview",
       "name": "Ricursive: Ripple 65B Preview",
       "created": 1793818990,
-      "contextLength": 1048576,
+      "contextLength": 131072,
       "inputModalities": [
         "text"
       ],
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1e-7,
-      "outputPrice": 3e-7,
-      "maxCompletionTokens": 131072
+      "inputPrice": 2e-7,
+      "outputPrice": 6e-7,
+      "maxCompletionTokens": 117964
     },
     {
       "id": "sakana/fugu-max",
@@ -6684,6 +6738,25 @@
       "maxCompletionTokens": 900000
     },
     {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "created": 1796352012,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "maxCompletionTokens": 943718
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
       "created": 1779985069,
@@ -6715,7 +6788,7 @@
       ],
       "inputPrice": 0.000001,
       "outputPrice": 0.0000027,
-      "maxCompletionTokens": 64000
+      "maxCompletionTokens": 943718
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -6773,8 +6846,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.25e-8,
-      "outputPrice": 3.3e-7,
+      "inputPrice": 1.32e-7,
+      "outputPrice": 5.28e-7,
       "maxCompletionTokens": 128000
     },
     {
@@ -6789,9 +6862,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.17e-7,
-      "outputPrice": 0.0000012505,
-      "maxCompletionTokens": 65536
+      "inputPrice": 8.34e-7,
+      "outputPrice": 0.000002501,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "tencent/hy4-flash",
@@ -6820,8 +6893,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.506e-7,
-      "outputPrice": 0.0000022509,
+      "inputPrice": 8.34e-7,
+      "outputPrice": 0.000002501,
       "maxCompletionTokens": 64000
     },
     {
@@ -6953,19 +7026,19 @@
       "maxCompletionTokens": 262144
     },
     {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "created": 1689984000,
-      "contextLength": 6144,
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "created": 1751986985,
+      "contextLength": 131072,
       "inputModalities": [
         "text"
       ],
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-7,
-      "outputPrice": 5e-7,
-      "maxCompletionTokens": 5529
+      "inputPrice": 0.000001,
+      "outputPrice": 0.000002625,
+      "maxCompletionTokens": 32768
     },
     {
       "id": "upstage/solar-mini-4-5",
