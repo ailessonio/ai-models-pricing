@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-07T13:22:44.634Z",
-  "modelCount": 455,
-  "paidModelCount": 440,
+  "updatedAt": "2026-12-08T14:24:23.077Z",
+  "modelCount": 462,
+  "paidModelCount": 447,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -394,8 +394,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.56e-8,
-      "outputPrice": 8.15e-8,
+      "inputPrice": 3.99e-8,
+      "outputPrice": 7.84e-8,
       "maxCompletionTokens": 131072
     },
     {
@@ -585,22 +585,6 @@
       "inputPrice": 3.5e-8,
       "outputPrice": 1.4e-7,
       "maxCompletionTokens": 5120
-    },
-    {
-      "id": "amazon/nova-premier-v1",
-      "name": "Amazon: Nova Premier 1.0",
-      "created": 1761950332,
-      "contextLength": 1000000,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.0000025,
-      "outputPrice": 0.0000125,
-      "maxCompletionTokens": 32000
     },
     {
       "id": "amazon/nova-pro-v1",
@@ -1890,6 +1874,23 @@
       "maxCompletionTokens": 58982
     },
     {
+      "id": "google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+      "created": 1782837225,
+      "contextLength": 65536,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "inputPrice": 1.25e-7,
+      "outputPrice": 7.5e-7,
+      "maxCompletionTokens": 58982
+    },
+    {
       "id": "google/gemini-3.1-flash-lite-preview",
       "name": "Google: Gemini 3.1 Flash Lite Preview",
       "created": 1772512673,
@@ -2344,6 +2345,23 @@
       "maxCompletionTokens": 58982
     },
     {
+      "id": "google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "created": 1791300825,
+      "contextLength": 65536,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "inputPrice": 7.5e-7,
+      "outputPrice": 0.00000375,
+      "maxCompletionTokens": 58982
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "name": "Google: Gemini Omni 1.1 Flash",
       "created": 1793825668,
@@ -2455,8 +2473,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9e-8,
-      "outputPrice": 3e-7,
+      "inputPrice": 4.455e-8,
+      "outputPrice": 1.6335e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -2475,6 +2493,23 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "maxCompletionTokens": 32768
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "created": 1775227989,
+      "contextLength": 262144,
+      "inputModalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 4.5e-8,
+      "outputPrice": 1.65e-7,
+      "maxCompletionTokens": 65536
     },
     {
       "id": "google/gemma-4-31b-it",
@@ -2638,6 +2673,22 @@
       "maxCompletionTokens": 32768
     },
     {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "created": 1794591958,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 3e-7,
+      "outputPrice": 9e-7,
+      "maxCompletionTokens": 235929
+    },
+    {
       "id": "inclusionai/lingsante-3.1-air-vl",
       "name": "inclusionAI: LingSante 3.1 Air VL",
       "created": 1795705284,
@@ -2649,8 +2700,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-8,
-      "outputPrice": 1.8e-7,
+      "inputPrice": 1.2e-7,
+      "outputPrice": 3.6e-7,
       "maxCompletionTokens": 32768
     },
     {
@@ -2868,7 +2919,7 @@
       ],
       "inputPrice": 1e-7,
       "outputPrice": 5e-7,
-      "maxCompletionTokens": 524288
+      "maxCompletionTokens": 943718
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -3405,7 +3456,7 @@
       "id": "mistralai/mistral-small-3.2-24b-instruct",
       "name": "Mistral: Mistral Small 3.2 24B",
       "created": 1750443016,
-      "contextLength": 256000,
+      "contextLength": 131072,
       "inputModalities": [
         "image",
         "text"
@@ -3715,8 +3766,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5e-7,
-      "outputPrice": 0.00000215,
+      "inputPrice": 2.5e-7,
+      "outputPrice": 0.000002,
       "maxCompletionTokens": 235929
     },
     {
@@ -3738,7 +3789,7 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "created": 1786452751,
-      "contextLength": 262144,
+      "contextLength": 1048576,
       "inputModalities": [
         "text"
       ],
@@ -4692,8 +4743,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000005,
-      "outputPrice": 0.00003,
+      "inputPrice": 0.0000055,
+      "outputPrice": 0.000033,
       "maxCompletionTokens": 128000
     },
     {
@@ -6002,8 +6053,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.5e-8,
-      "outputPrice": 1.25e-7,
+      "inputPrice": 8.4e-8,
+      "outputPrice": 1.23e-7,
       "maxCompletionTokens": 40960
     },
     {
@@ -6071,7 +6122,7 @@
         "text"
       ],
       "inputPrice": 2.5e-7,
-      "outputPrice": 0.000002,
+      "outputPrice": 0.00000243,
       "maxCompletionTokens": 65536
     },
     {
@@ -6087,8 +6138,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.2e-7,
-      "outputPrice": 9e-7,
+      "inputPrice": 1.17e-7,
+      "outputPrice": 8.78e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6339,6 +6390,23 @@
       ],
       "inputPrice": 6e-8,
       "outputPrice": 3.6e-7,
+      "maxCompletionTokens": 65536
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "created": 1796350868,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 3.9e-8,
+      "outputPrice": 2.9e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6846,8 +6914,24 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-8,
-      "outputPrice": 2.4e-7,
+      "inputPrice": 2.475e-8,
+      "outputPrice": 9.9e-8,
+      "maxCompletionTokens": 65536
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "created": 1795227585,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 2.5e-8,
+      "outputPrice": 1e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -7354,6 +7438,21 @@
       "maxCompletionTokens": 131072
     },
     {
+      "id": "z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "created": 1775578025,
+      "contextLength": 202752,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 8.5e-7,
+      "outputPrice": 0.00000275,
+      "maxCompletionTokens": 65535
+    },
+    {
       "id": "z-ai/glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "created": 1781631930,
@@ -7367,6 +7466,21 @@
       "inputPrice": 7e-9,
       "outputPrice": 0.0000058,
       "maxCompletionTokens": 943718
+    },
+    {
+      "id": "z-ai/glm-5.2:tee",
+      "name": "Z.ai: GLM 5.2 (TEE)",
+      "created": 1781631930,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 5.5e-7,
+      "outputPrice": 0.00000175,
+      "maxCompletionTokens": 65535
     },
     {
       "id": "z-ai/glm-5.3",
@@ -7396,8 +7510,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.56e-8,
-      "outputPrice": 8.15e-8,
+      "inputPrice": 3.99e-8,
+      "outputPrice": 7.84e-8,
       "maxCompletionTokens": 131072
     },
     {

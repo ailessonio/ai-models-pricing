@@ -12,11 +12,12 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 
 **[Comparar modelos y calcular costes en AILesson](https://ailesson.io/es/llm-price)**
 
-**Último cambio de datos:** 2026-12-07 · **440 modelos de pago** · **52 proveedores**
+**Último cambio de datos:** 2026-12-08 · **447 modelos de pago** · **52 proveedores**
 
 | Modelo | Proveedor | Entrada / 1 M de tokens | Salida / 1 M de tokens | Contexto | Modalidades de entrada | Lanzamiento |
 | --- | --- | ---: | ---: | ---: | --- | ---: |
 | [Qwen: Qwen4 35B A3B](https://ailesson.io/es/llm-price/model/qwen-qwen4-35b-a3b) | Qwen | $0.06 | $0.36 | 1,048,576 | text, image, video | 2026-12-04 |
+| [Qwen: Qwen4 35B A3B (TEE)](https://ailesson.io/es/llm-price/model/qwen-qwen4-35b-a3b-tee) | Qwen | $0.039 | $0.29 | 1,048,576 | text, image, video | 2026-12-04 |
 | [MiniMax: MiniMax M4](https://ailesson.io/es/llm-price/model/minimax-minimax-m4) | MiniMax | $0.80 | $3.10 | 1,000,000 | text, image, video | 2026-12-03 |
 | [Z.ai: GLM 5.4](https://ailesson.io/es/llm-price/model/z-ai-glm-5-4) | Z.ai | $1.40 | $4.40 | 1,048,576 | text, image, video | 2026-12-02 |
 | [Amazon Ergo](https://ailesson.io/es/llm-price/model/amazon-ergo-1-0) | Amazon | $1.00 | $3.00 | 1,048,576 | text | 2026-12-01 |
@@ -25,12 +26,13 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Google: Gemini Neon Latest](https://ailesson.io/es/llm-price/model/~google-gemini-neon-latest) | Google | $3.00 | $15.00 | 1,048,576 | audio, file, image, text, video | 2026-11-30 |
 | [MoonshotAI: Kimi Pro Latest](https://ailesson.io/es/llm-price/model/~moonshotai-kimi-pro-latest) | Moonshot AI | $0.2403 | $8.1523 | 1,048,576 | text, image, video | 2026-11-30 |
 | [StepFun: Step 5](https://ailesson.io/es/llm-price/model/stepfun-step-5) | Stepfun | $1.00 | $2.70 | 1,048,576 | text, image, video | 2026-11-30 |
-| [inclusionAI: LingSante 3.1 Air VL](https://ailesson.io/es/llm-price/model/inclusionai-lingsante-3-1-air-vl) | Inclusionai | $0.06 | $0.18 | 131,072 | text, image | 2026-11-26 |
+| [inclusionAI: LingSante 3.1 Air VL](https://ailesson.io/es/llm-price/model/inclusionai-lingsante-3-1-air-vl) | Inclusionai | $0.12 | $0.36 | 131,072 | text, image | 2026-11-26 |
 | [inclusionAI: Ling 3.2 Air](https://ailesson.io/es/llm-price/model/inclusionai-ling-3-2-air) | Inclusionai | $0.50 | $1.00 | 262,144 | text, image | 2026-11-25 |
 | [Upstage: Solar Mini 4.5](https://ailesson.io/es/llm-price/model/upstage-solar-mini-4-5) | Upstage | $0.01 | $0.04 | 524,288 | text | 2026-11-24 |
 | [Upstage: Solar Pro 4 Contributor](https://ailesson.io/es/llm-price/model/upstage-solar-pro-4-contributor) | Upstage | $0.09 | $0.36 | 524,288 | text | 2026-11-24 |
 | [Xiaomi: MiMo-V2.6-Flash-MOPD](https://ailesson.io/es/llm-price/model/xiaomi-mimo-v2-6-flash-mopd) | Xiaomi | $0.50 | $1.00 | 1,048,576 | text, image, video, audio | 2026-11-23 |
-| [Thinking Machines: Inkling 2 Mini](https://ailesson.io/es/llm-price/model/thinkingmachines-inkling-2-mini) | Thinkingmachines | $0.06 | $0.24 | 1,048,576 | text, image | 2026-11-21 |
+| [Thinking Machines: Inkling 2 Mini](https://ailesson.io/es/llm-price/model/thinkingmachines-inkling-2-mini) | Thinkingmachines | $0.02475 | $0.099 | 1,048,576 | text, image | 2026-11-21 |
+| [Thinking Machines: Inkling 2 Mini (TEE)](https://ailesson.io/es/llm-price/model/thinkingmachines-inkling-2-mini-tee) | Thinkingmachines | $0.025 | $0.10 | 262,144 | text, image | 2026-11-21 |
 | [RadixArk: DaisyRose 27B](https://ailesson.io/es/llm-price/model/radixark-daisyrose-27b) | Radixark | $0.15 | $1.875 | 262,144 | text, image | 2026-11-21 |
 | [Mistral: Pixtral Large 2502](https://ailesson.io/es/llm-price/model/mistralai-pixtral-large-2502) | Mistral AI | $2.00 | $6.00 | 128,000 | text, image | 2026-11-20 |
 | [Google: Gemini 4 Neon](https://ailesson.io/es/llm-price/model/google-gemini-4-neon) | Google | $3.00 | $15.00 | 1,048,576 | audio, file, image, text, video | 2026-11-18 |
@@ -45,6 +47,7 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [OpenAI: GPT-6.2 Sol (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-6-2-sol-batch) | OpenAI | $1.00 | $5.00 | 1,050,000 | file, image, text | 2026-11-17 |
 | [Tencent: Hy4 flash](https://ailesson.io/es/llm-price/model/tencent-hy4-flash) | Tencent | $0.07 | $0.281 | 1,048,576 | text, image | 2026-11-16 |
 | [Qwen: Qwen4 Max](https://ailesson.io/es/llm-price/model/qwen-qwen4-max) | Qwen | $1.425 | $4.275 | 1,000,000 | text, image, video | 2026-11-16 |
+| [inclusionAI: Ling 3.2 Flash](https://ailesson.io/es/llm-price/model/inclusionai-ling-3-2-flash) | Inclusionai | $0.30 | $0.90 | 262,144 | text, image | 2026-11-13 |
 | [Google: Gemini 4 Hydrogen](https://ailesson.io/es/llm-price/model/google-gemini-4-hydrogen) | Google | $1.50 | $7.50 | 1,048,576 | audio, file, image, text, video | 2026-11-12 |
 | [Google: Gemini 4 Hydrogen (batch)](https://ailesson.io/es/llm-price/model/google-gemini-4-hydrogen-batch) | Google | $0.75 | $3.75 | 1,048,576 | audio, file, image, text, video | 2026-11-12 |
 | [Baidu: ERNIE-5.5-Flash-Preview](https://ailesson.io/es/llm-price/model/baidu-ernie-5-5-flash-preview) | Baidu | $0.28 | $1.13 | 1,024,000 | text | 2026-11-10 |
@@ -92,6 +95,7 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Anthropic: Claude Haiku 5.5](https://ailesson.io/es/llm-price/model/anthropic-claude-haiku-5-5) | Anthropic | $0.10 | $0.50 | 1,000,000 | text, image, file | 2026-10-07 |
 | [Anthropic: Claude Haiku 5.5 (batch)](https://ailesson.io/es/llm-price/model/anthropic-claude-haiku-5-5-batch) | Anthropic | $0.05 | $0.25 | 1,000,000 | text, image, file | 2026-10-07 |
 | [Google: Nano Banana 2.1](https://ailesson.io/es/llm-price/model/google-gemini-nano-banana-2-1) | Google | $1.50 | $7.50 | 65,536 | image, text | 2026-10-06 |
+| [Google: Nano Banana 2.1 (batch)](https://ailesson.io/es/llm-price/model/google-gemini-nano-banana-2-1-batch) | Google | $0.75 | $3.75 | 65,536 | image, text | 2026-10-06 |
 | [Mistral: Mistral Large 4](https://ailesson.io/es/llm-price/model/mistralai-mistral-large-4-0) | Mistral AI | $0.70 | $2.10 | 1,048,576 | text, image | 2026-10-06 |
 | [inclusionAI: Ling 3.1 Flash](https://ailesson.io/es/llm-price/model/inclusionai-ling-3-1-flash) | Inclusionai | $0.30 | $0.90 | 1,048,576 | text | 2026-10-02 |
 | [OpenAI: GPT-6.1 Sol Pro](https://ailesson.io/es/llm-price/model/openai-gpt-6-1-sol-pro) | OpenAI | $2.00 | $10.00 | 1,050,000 | file, image, text | 2026-09-29 |
@@ -153,10 +157,10 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Anthropic: Claude Fable 5.1 (batch)](https://ailesson.io/es/llm-price/model/anthropic-claude-fable-5-1-batch) | Anthropic | $5.00 | $25.00 | 1,000,000 | text, image, file | 2026-09-01 |
 | [IBM: Granite 4.2 8B](https://ailesson.io/es/llm-price/model/ibm-granite-granite-4-2-8b) | Ibm Granite | $0.06 | $0.15 | 131,072 | text | 2026-08-31 |
 | [Tencent: Hy4 preview](https://ailesson.io/es/llm-price/model/tencent-hy4-preview) | Tencent | $0.834 | $2.501 | 1,048,576 | text | 2026-08-28 |
-| [Z.ai: GLM Flash Latest](https://ailesson.io/es/llm-price/model/~z-ai-glm-flash-latest) | Z.ai | $0.0356 | $0.0815 | 1,048,576 | text, image, video | 2026-08-27 |
+| [Z.ai: GLM Flash Latest](https://ailesson.io/es/llm-price/model/~z-ai-glm-flash-latest) | Z.ai | $0.0399 | $0.0784 | 1,048,576 | text, image, video | 2026-08-27 |
 | [Z.ai: GLM Flash Latest (TEE)](https://ailesson.io/es/llm-price/model/~z-ai-glm-flash-latest-tee) | Z.ai | $0.08 | $0.50 | 1,048,576 | text, image, video | 2026-08-27 |
 | [Qwen: Qwen3.8 Flash](https://ailesson.io/es/llm-price/model/qwen-qwen3-8-flash) | Qwen | $0.15 | $0.47 | 1,000,000 | text, image, video | 2026-08-26 |
-| [Z.ai: GLM 5.3 Flash](https://ailesson.io/es/llm-price/model/z-ai-glm-5-3-flash) | Z.ai | $0.0356 | $0.0815 | 1,048,576 | text, image, video | 2026-08-26 |
+| [Z.ai: GLM 5.3 Flash](https://ailesson.io/es/llm-price/model/z-ai-glm-5-3-flash) | Z.ai | $0.0399 | $0.0784 | 1,048,576 | text, image, video | 2026-08-26 |
 | [Z.ai: GLM 5.3 Flash (batch)](https://ailesson.io/es/llm-price/model/z-ai-glm-5-3-flash-batch) | Z.ai | $0.023 | $0.068 | 1,048,576 | text, image, video | 2026-08-26 |
 | [Z.ai: GLM 5.3 Flash (TEE)](https://ailesson.io/es/llm-price/model/z-ai-glm-5-3-flash-tee) | Z.ai | $0.08 | $0.50 | 1,048,576 | text, image, video | 2026-08-26 |
 | [Meta: Muse Spark 1.2 Contributor](https://ailesson.io/es/llm-price/model/meta-muse-spark-1-2-contributor) | Meta | $0.10 | $0.20 | 1,048,576 | text, image, video, file | 2026-08-21 |
@@ -176,7 +180,7 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [DeepSeek: DeepSeek V4 Pro 0813](https://ailesson.io/es/llm-price/model/deepseek-deepseek-v4-pro-0813) | DeepSeek | $0.30 | $4.40 | 1,048,576 | text | 2026-08-12 |
 | [SpaceXSI: Grok 4.6](https://ailesson.io/es/llm-price/model/x-ai-grok-4-6) | xAI | $2.00 | $6.00 | 500,000 | text, image, file | 2026-08-12 |
 | [SpaceXSI: Grok 4.6 (batch)](https://ailesson.io/es/llm-price/model/x-ai-grok-4-6-batch) | xAI | $1.60 | $4.80 | 500,000 | text, image, file | 2026-08-12 |
-| [NVIDIA: Nemotron 3.5 Lightning](https://ailesson.io/es/llm-price/model/nvidia-nemotron-3-5-lightning) | NVIDIA | $0.06 | $0.16 | 262,144 | text | 2026-08-11 |
+| [NVIDIA: Nemotron 3.5 Lightning](https://ailesson.io/es/llm-price/model/nvidia-nemotron-3-5-lightning) | NVIDIA | $0.06 | $0.16 | 1,048,576 | text | 2026-08-11 |
 | [Sakana: Sakana Namazu](https://ailesson.io/es/llm-price/model/sakana-sakana-namazu) | Sakana | $1.90 | $6.00 | 262,144 | text, image, file | 2026-08-11 |
 | [Upstage: Solar Pro 4](https://ailesson.io/es/llm-price/model/upstage-solar-pro4) | Upstage | $0.15 | $0.60 | 524,288 | text | 2026-08-10 |
 | [Meta: Muse Glimmer 30B](https://ailesson.io/es/llm-price/model/meta-muse-glimmer-30b) | Meta | $0.30 | $1.20 | 131,072 | text, image | 2026-08-09 |
@@ -209,7 +213,7 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [OpenAI: GPT-5.6 Terra (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-5-6-terra-batch) | OpenAI | $1.00 | $6.00 | 1,050,000 | file, image, text | 2026-07-09 |
 | [OpenAI: GPT-5.6 Sol Pro](https://ailesson.io/es/llm-price/model/openai-gpt-5-6-sol-pro) | OpenAI | $5.00 | $30.00 | 1,050,000 | file, image, text | 2026-07-09 |
 | [OpenAI: GPT-5.6 Sol Pro (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-5-6-sol-pro-batch) | OpenAI | $2.50 | $15.00 | 1,050,000 | file, image, text | 2026-07-09 |
-| [OpenAI: GPT-5.6 Sol](https://ailesson.io/es/llm-price/model/openai-gpt-5-6-sol) | OpenAI | $5.00 | $30.00 | 1,050,000 | file, image, text | 2026-07-09 |
+| [OpenAI: GPT-5.6 Sol](https://ailesson.io/es/llm-price/model/openai-gpt-5-6-sol) | OpenAI | $5.50 | $33.00 | 1,050,000 | file, image, text | 2026-07-09 |
 | [OpenAI: GPT-5.6 Sol (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-5-6-sol-batch) | OpenAI | $2.50 | $15.00 | 1,050,000 | file, image, text | 2026-07-09 |
 | [SpaceXSI: Grok 4.5](https://ailesson.io/es/llm-price/model/x-ai-grok-4-5) | xAI | $2.00 | $6.00 | 500,000 | text, image, file | 2026-07-08 |
 | [xAI: Grok Latest](https://ailesson.io/es/llm-price/model/~x-ai-grok-latest) | xAI | $2.00 | $6.00 | 500,000 | text, image, file | 2026-07-08 |
@@ -219,15 +223,17 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Anthropic: Claude Sonnet 5](https://ailesson.io/es/llm-price/model/anthropic-claude-sonnet-5) | Anthropic | $2.00 | $10.00 | 1,000,000 | text, image, file | 2026-06-30 |
 | [Anthropic: Claude Sonnet 5 (batch)](https://ailesson.io/es/llm-price/model/anthropic-claude-sonnet-5-batch) | Anthropic | $1.00 | $5.00 | 1,000,000 | text, image, file | 2026-06-30 |
 | [Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)](https://ailesson.io/es/llm-price/model/google-gemini-3-1-flash-lite-image) | Google | $0.25 | $1.50 | 65,536 | image, text | 2026-06-30 |
+| [Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)](https://ailesson.io/es/llm-price/model/google-gemini-3-1-flash-lite-image-batch) | Google | $0.125 | $0.75 | 65,536 | image, text | 2026-06-30 |
 | [Sakana: Fugu Ultra](https://ailesson.io/es/llm-price/model/sakana-fugu-ultra) | Sakana | $5.00 | $30.00 | 1,000,000 | text, image | 2026-06-24 |
 | [Google: Nano Banana 2 (Gemini 3.1 Flash Image)](https://ailesson.io/es/llm-price/model/google-gemini-3-1-flash-image) | Google | $0.50 | $3.00 | 131,072 | image, text | 2026-06-18 |
 | [Google: Nano Banana Pro (Gemini 3 Pro Image)](https://ailesson.io/es/llm-price/model/google-gemini-3-pro-image) | Google | $2.00 | $12.00 | 131,072 | image, text | 2026-06-18 |
 | [Z.ai: GLM 5.2](https://ailesson.io/es/llm-price/model/z-ai-glm-5-2) | Z.ai | $0.007 | $5.80 | 1,048,576 | text | 2026-06-16 |
+| [Z.ai: GLM 5.2 (TEE)](https://ailesson.io/es/llm-price/model/z-ai-glm-5-2-tee) | Z.ai | $0.55 | $1.75 | 1,048,576 | text | 2026-06-16 |
 | [MoonshotAI: Kimi K2.7 Code](https://ailesson.io/es/llm-price/model/moonshotai-kimi-k2-7-code) | Moonshot AI | $0.63 | $3.50 | 262,144 | text, image | 2026-06-12 |
 | [Anthropic: Claude Fable Latest](https://ailesson.io/es/llm-price/model/~anthropic-claude-fable-latest) | Anthropic | $8.00 | $40.00 | 1,000,000 | text, image, file | 2026-06-09 |
 | [Anthropic: Claude Fable 5](https://ailesson.io/es/llm-price/model/anthropic-claude-fable-5) | Anthropic | $10.00 | $50.00 | 1,000,000 | text, image, file | 2026-06-09 |
 | [Anthropic: Claude Fable 5 (batch)](https://ailesson.io/es/llm-price/model/anthropic-claude-fable-5-batch) | Anthropic | $5.00 | $25.00 | 1,000,000 | text, image, file | 2026-06-09 |
-| [NVIDIA: Nemotron 3 Ultra](https://ailesson.io/es/llm-price/model/nvidia-nemotron-3-ultra-550b-a55b) | NVIDIA | $0.50 | $2.15 | 262,144 | text | 2026-06-04 |
+| [NVIDIA: Nemotron 3 Ultra](https://ailesson.io/es/llm-price/model/nvidia-nemotron-3-ultra-550b-a55b) | NVIDIA | $0.25 | $2.00 | 262,144 | text | 2026-06-04 |
 | [Qwen: Qwen3.7 Plus](https://ailesson.io/es/llm-price/model/qwen-qwen3-7-plus) | Qwen | $0.32 | $1.28 | 1,000,000 | text, image | 2026-06-03 |
 | [Qwen: Qwen3.7 Plus (batch)](https://ailesson.io/es/llm-price/model/qwen-qwen3-7-plus-batch) | Qwen | $0.23 | $0.92 | 262,144 | text, image | 2026-06-03 |
 | [MiniMax: MiniMax M3](https://ailesson.io/es/llm-price/model/minimax-minimax-m3) | MiniMax | $0.30 | $1.20 | 1,048,576 | text, image, video | 2026-05-31 |
@@ -254,8 +260,8 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Anthropic: Claude Sonnet Latest](https://ailesson.io/es/llm-price/model/~anthropic-claude-sonnet-latest) | Anthropic | $2.00 | $10.00 | 1,000,000 | text, image, file | 2026-04-27 |
 | [Qwen: Qwen3.5 Plus 2026-04-20](https://ailesson.io/es/llm-price/model/qwen-qwen3-5-plus-20260420) | Qwen | $0.30 | $1.80 | 1,000,000 | text, image, video | 2026-04-27 |
 | [Qwen: Qwen3.6 Flash](https://ailesson.io/es/llm-price/model/qwen-qwen3-6-flash) | Qwen | $0.1875 | $1.125 | 1,000,000 | text, image, video | 2026-04-27 |
-| [Qwen: Qwen3.6 35B A3B](https://ailesson.io/es/llm-price/model/qwen-qwen3-6-35b-a3b) | Qwen | $0.12 | $0.90 | 262,144 | text, image, video | 2026-04-27 |
-| [Qwen: Qwen3.6 27B](https://ailesson.io/es/llm-price/model/qwen-qwen3-6-27b) | Qwen | $0.25 | $2.00 | 262,144 | text, image, video | 2026-04-27 |
+| [Qwen: Qwen3.6 35B A3B](https://ailesson.io/es/llm-price/model/qwen-qwen3-6-35b-a3b) | Qwen | $0.117 | $0.878 | 262,144 | text, image, video | 2026-04-27 |
+| [Qwen: Qwen3.6 27B](https://ailesson.io/es/llm-price/model/qwen-qwen3-6-27b) | Qwen | $0.25 | $2.43 | 262,144 | text, image, video | 2026-04-27 |
 | [OpenAI: GPT-5.5 Pro](https://ailesson.io/es/llm-price/model/openai-gpt-5-5-pro) | OpenAI | $30.00 | $180.00 | 1,050,000 | file, image, text | 2026-04-24 |
 | [OpenAI: GPT-5.5 Pro (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-5-5-pro-batch) | OpenAI | $15.00 | $90.00 | 1,050,000 | file, image, text | 2026-04-24 |
 | [OpenAI: GPT-5.5](https://ailesson.io/es/llm-price/model/openai-gpt-5-5) | OpenAI | $5.00 | $30.00 | 1,050,000 | file, image, text | 2026-04-24 |
@@ -268,7 +274,9 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Anthropic: Claude Opus 4.7](https://ailesson.io/es/llm-price/model/anthropic-claude-opus-4-7) | Anthropic | $5.00 | $25.00 | 1,000,000 | text, image, file | 2026-04-16 |
 | [Anthropic: Claude Opus 4.7 (batch)](https://ailesson.io/es/llm-price/model/anthropic-claude-opus-4-7-batch) | Anthropic | $2.50 | $12.50 | 1,000,000 | text, image, file | 2026-04-16 |
 | [Z.ai: GLM 5.1](https://ailesson.io/es/llm-price/model/z-ai-glm-5-1) | Z.ai | $1.40 | $4.40 | 204,800 | text | 2026-04-07 |
-| [Google: Gemma 4 26B A4B](https://ailesson.io/es/llm-price/model/google-gemma-4-26b-a4b-it) | Google | $0.09 | $0.30 | 262,144 | image, text, video | 2026-04-03 |
+| [Z.ai: GLM 5.1 (TEE)](https://ailesson.io/es/llm-price/model/z-ai-glm-5-1-tee) | Z.ai | $0.85 | $2.75 | 202,752 | text | 2026-04-07 |
+| [Google: Gemma 4 26B A4B](https://ailesson.io/es/llm-price/model/google-gemma-4-26b-a4b-it) | Google | $0.04455 | $0.16335 | 262,144 | image, text, video | 2026-04-03 |
+| [Google: Gemma 4 26B A4B  (TEE)](https://ailesson.io/es/llm-price/model/google-gemma-4-26b-a4b-it-tee) | Google | $0.045 | $0.165 | 262,144 | image, text, video | 2026-04-03 |
 | [Google: Gemma 4 31B](https://ailesson.io/es/llm-price/model/google-gemma-4-31b-it) | Google | $0.20 | $0.40 | 262,144 | image, text, video | 2026-04-02 |
 | [Qwen: Qwen3.6 Plus](https://ailesson.io/es/llm-price/model/qwen-qwen3-6-plus) | Qwen | $0.325 | $1.95 | 1,000,000 | text, image, video | 2026-04-02 |
 | [Z.ai: GLM 5V Turbo](https://ailesson.io/es/llm-price/model/z-ai-glm-5v-turbo) | Z.ai | $1.20 | $4.00 | 202,752 | image, text, video | 2026-04-01 |
@@ -285,7 +293,7 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Z.ai: GLM 5 Turbo](https://ailesson.io/es/llm-price/model/z-ai-glm-5-turbo) | Z.ai | $1.20 | $4.00 | 202,752 | text | 2026-03-15 |
 | [NVIDIA: Nemotron 3 Super](https://ailesson.io/es/llm-price/model/nvidia-nemotron-3-super-120b-a12b) | NVIDIA | $0.075 | $0.40 | 262,144 | text | 2026-03-11 |
 | [ByteDance Seed: Seed-2.0-Lite](https://ailesson.io/es/llm-price/model/bytedance-seed-seed-2-0-lite) | Bytedance Seed | $0.25 | $2.00 | 262,144 | text, image, video | 2026-03-10 |
-| [Qwen: Qwen3.5-9B](https://ailesson.io/es/llm-price/model/qwen-qwen3-5-9b) | Qwen | $0.085 | $0.125 | 262,144 | text, image, video | 2026-03-10 |
+| [Qwen: Qwen3.5-9B](https://ailesson.io/es/llm-price/model/qwen-qwen3-5-9b) | Qwen | $0.084 | $0.123 | 262,144 | text, image, video | 2026-03-10 |
 | [OpenAI: GPT-5.4 Pro](https://ailesson.io/es/llm-price/model/openai-gpt-5-4-pro) | OpenAI | $30.00 | $180.00 | 1,050,000 | text, image, file | 2026-03-05 |
 | [OpenAI: GPT-5.4 Pro (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-5-4-pro-batch) | OpenAI | $15.00 | $90.00 | 1,050,000 | text, image, file | 2026-03-05 |
 | [OpenAI: GPT-5.4](https://ailesson.io/es/llm-price/model/openai-gpt-5-4) | OpenAI | $2.50 | $15.00 | 1,050,000 | text, image, file | 2026-03-05 |
@@ -344,7 +352,6 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [OpenAI: GPT-5.1 (batch)](https://ailesson.io/es/llm-price/model/openai-gpt-5-1-batch) | OpenAI | $0.625 | $5.00 | 400,000 | image, text, file | 2025-11-13 |
 | [OpenAI: GPT-5.1-Codex](https://ailesson.io/es/llm-price/model/openai-gpt-5-1-codex) | OpenAI | $1.25 | $10.00 | 400,000 | text, image | 2025-11-13 |
 | [OpenAI: GPT-5.1-Codex-Mini](https://ailesson.io/es/llm-price/model/openai-gpt-5-1-codex-mini) | OpenAI | $0.25 | $2.00 | 400,000 | image, text | 2025-11-13 |
-| [Amazon: Nova Premier 1.0](https://ailesson.io/es/llm-price/model/amazon-nova-premier-v1) | Amazon | $2.50 | $12.50 | 1,000,000 | text, image | 2025-10-31 |
 | [Perplexity: Sonar Pro Search](https://ailesson.io/es/llm-price/model/perplexity-sonar-pro-search) | Perplexity | $3.00 | $15.00 | 200,000 | text, image | 2025-10-30 |
 | [Mistral: Voxtral Small 24B 2507](https://ailesson.io/es/llm-price/model/mistralai-voxtral-small-24b-2507) | Mistral AI | $0.10 | $0.30 | 32,768 | text, audio, file | 2025-10-30 |
 | [OpenAI: gpt-oss-safeguard-20b](https://ailesson.io/es/llm-price/model/openai-gpt-oss-safeguard-20b) | OpenAI | $0.17 | $0.36 | 131,072 | text | 2025-10-29 |
@@ -396,7 +403,7 @@ Compara precios de tokens de entrada y salida, ventanas de contexto, proveedores
 | [Morph: Morph V3 Large (batch)](https://ailesson.io/es/llm-price/model/morph-morph-v3-large-batch) | Morph | $0.45 | $0.95 | 262,144 | text | 2025-07-07 |
 | [Morph: Morph V3 Fast](https://ailesson.io/es/llm-price/model/morph-morph-v3-fast) | Morph | $0.80 | $1.20 | 262,144 | text | 2025-07-07 |
 | [Morph: Morph V3 Fast (batch)](https://ailesson.io/es/llm-price/model/morph-morph-v3-fast-batch) | Morph | $0.40 | $0.60 | 81,920 | text | 2025-07-07 |
-| [Mistral: Mistral Small 3.2 24B](https://ailesson.io/es/llm-price/model/mistralai-mistral-small-3-2-24b-instruct) | Mistral AI | $0.075 | $0.20 | 256,000 | image, text | 2025-06-20 |
+| [Mistral: Mistral Small 3.2 24B](https://ailesson.io/es/llm-price/model/mistralai-mistral-small-3-2-24b-instruct) | Mistral AI | $0.075 | $0.20 | 131,072 | image, text | 2025-06-20 |
 | [OpenAI: o3 Pro](https://ailesson.io/es/llm-price/model/openai-o3-pro) | OpenAI | $20.00 | $80.00 | 200,000 | text, file, image | 2025-06-10 |
 | [Google: Gemini 2.5 Pro Preview 06-05](https://ailesson.io/es/llm-price/model/google-gemini-2-5-pro-preview) | Google | $1.25 | $10.00 | 1,048,576 | file, image, text, audio | 2025-06-05 |
 | [DeepSeek: R1 0528](https://ailesson.io/es/llm-price/model/deepseek-deepseek-r1-0528) | DeepSeek | $0.50 | $2.15 | 163,840 | text | 2025-05-28 |
