@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-09T16:41:16.471Z",
-  "modelCount": 466,
+  "updatedAt": "2026-12-10T18:08:43.167Z",
+  "modelCount": 465,
   "paidModelCount": 451,
   "models": [
     {
@@ -85,9 +85,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.9e-9,
-      "outputPrice": 3.3e-7,
-      "maxCompletionTokens": 943718
+      "inputPrice": 2e-8,
+      "outputPrice": 2e-7,
+      "maxCompletionTokens": 384000
     },
     {
       "id": "~deepseek/deepseek-flash-latest:tee",
@@ -116,8 +116,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.294e-7,
-      "outputPrice": 0.0000044,
+      "inputPrice": 1.386e-7,
+      "outputPrice": 4.158e-7,
       "maxCompletionTokens": 393216
     },
     {
@@ -394,7 +394,7 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.99e-8,
+      "inputPrice": 3.56e-8,
       "outputPrice": 7.84e-8,
       "maxCompletionTokens": 131072
     },
@@ -430,7 +430,7 @@
       ],
       "inputPrice": 0.0000012,
       "outputPrice": 0.000004,
-      "maxCompletionTokens": 131072
+      "maxCompletionTokens": 943718
     },
     {
       "id": "aion-labs/aion-2.0",
@@ -1560,8 +1560,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.9782e-7,
-      "outputPrice": 0.000001564,
+      "inputPrice": 7.45334e-7,
+      "outputPrice": 0.0000015075,
       "maxCompletionTokens": 393216
     },
     {
@@ -1575,8 +1575,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.294e-7,
-      "outputPrice": 0.0000044,
+      "inputPrice": 5.5e-7,
+      "outputPrice": 0.000002,
       "maxCompletionTokens": 393216
     },
     {
@@ -1591,9 +1591,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.9e-9,
-      "outputPrice": 5e-7,
-      "maxCompletionTokens": 943718
+      "inputPrice": 1.2e-7,
+      "outputPrice": 4.8e-7,
+      "maxCompletionTokens": 393216
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1607,8 +1607,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.9e-9,
-      "outputPrice": 3.3e-7,
+      "inputPrice": 4.5e-8,
+      "outputPrice": 2.5e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -2725,7 +2725,7 @@
       "id": "inclusionai/ling-3.2-flash",
       "name": "inclusionAI: Ling 3.2 Flash",
       "created": 1794591958,
-      "contextLength": 262144,
+      "contextLength": 1048576,
       "inputModalities": [
         "text",
         "image"
@@ -3834,8 +3834,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-7,
-      "outputPrice": 0.0000024,
+      "inputPrice": 3e-7,
+      "outputPrice": 0.0000012,
       "maxCompletionTokens": 235929
     },
     {
@@ -3864,9 +3864,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-8,
-      "outputPrice": 1.6e-7,
-      "maxCompletionTokens": 32768
+      "inputPrice": 2.5e-8,
+      "outputPrice": 1e-7,
+      "maxCompletionTokens": 235929
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -5620,22 +5620,6 @@
       "maxCompletionTokens": 943718
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "contextLength": 1048576,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0,
-      "outputPrice": 0,
-      "maxCompletionTokens": 943718
-    },
-    {
       "id": "perceptron/perceptron-mk1",
       "name": "Perceptron: Perceptron Mk1",
       "created": 1778597029,
@@ -6138,8 +6122,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.5e-8,
-      "outputPrice": 1.25e-7,
+      "inputPrice": 8.3e-8,
+      "outputPrice": 1.22e-7,
       "maxCompletionTokens": 40960
     },
     {
@@ -6983,8 +6967,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000001,
-      "outputPrice": 0.00000405,
+      "inputPrice": 0.00000125,
+      "outputPrice": 0.0000050625,
       "maxCompletionTokens": 471859
     },
     {
@@ -7580,9 +7564,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.2e-8,
-      "outputPrice": 1.84e-7,
-      "maxCompletionTokens": 943718
+      "inputPrice": 1.05e-7,
+      "outputPrice": 3.4e-7,
+      "maxCompletionTokens": 131072
     },
     {
       "id": "z-ai/glm-5.3-flash:batch",
