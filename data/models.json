@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-11T19:31:32.069Z",
-  "modelCount": 455,
-  "paidModelCount": 441,
+  "updatedAt": "2026-12-12T18:10:25.221Z",
+  "modelCount": 457,
+  "paidModelCount": 443,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -272,7 +272,8 @@
       "inputModalities": [
         "file",
         "image",
-        "text"
+        "text",
+        "audio"
       ],
       "outputModalities": [
         "text"
@@ -1560,8 +1561,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6.6431e-7,
-      "outputPrice": 0.000001551,
+      "inputPrice": 8.9e-7,
+      "outputPrice": 0.0000015069,
       "maxCompletionTokens": 393216
     },
     {
@@ -1591,8 +1592,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9e-8,
-      "outputPrice": 3.6e-7,
+      "inputPrice": 1.4e-7,
+      "outputPrice": 4.2e-7,
       "maxCompletionTokens": 393216
     },
     {
@@ -1607,9 +1608,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.5e-8,
-      "outputPrice": 2.5e-7,
-      "maxCompletionTokens": 943718
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
+      "maxCompletionTokens": 393216
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -2226,7 +2227,7 @@
       ],
       "inputPrice": 0.000002,
       "outputPrice": 0.00001,
-      "maxCompletionTokens": 943718
+      "maxCompletionTokens": 32768
     },
     {
       "id": "google/gemini-4-carbon",
@@ -2505,8 +2506,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9e-8,
-      "outputPrice": 2.7e-7,
+      "inputPrice": 6.75e-8,
+      "outputPrice": 2.025e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -3597,8 +3598,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9.5e-7,
-      "outputPrice": 0.000004,
+      "inputPrice": 6.5e-7,
+      "outputPrice": 0.00000341,
       "maxCompletionTokens": 235929
     },
     {
@@ -3630,8 +3631,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.92e-7,
-      "outputPrice": 0.0000159,
+      "inputPrice": 0.0000015,
+      "outputPrice": 0.0000075,
       "maxCompletionTokens": 943718
     },
     {
@@ -3864,9 +3865,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.5e-8,
-      "outputPrice": 1e-7,
-      "maxCompletionTokens": 235929
+      "inputPrice": 5e-8,
+      "outputPrice": 1.6e-7,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -5308,6 +5309,42 @@
       "maxCompletionTokens": 128000
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "created": 1796996550,
+      "contextLength": 1050000,
+      "inputModalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000008,
+      "outputPrice": 0.00004,
+      "maxCompletionTokens": 128000
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "created": 1796996550,
+      "contextLength": 1050000,
+      "inputModalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
+      "maxCompletionTokens": 128000
+    },
+    {
       "id": "openai/gpt-audio",
       "name": "OpenAI: GPT Audio",
       "created": 1768862569,
@@ -6070,8 +6107,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.13e-7,
-      "outputPrice": 8.5e-7,
+      "inputPrice": 1.2e-7,
+      "outputPrice": 9e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6251,8 +6288,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.13e-7,
-      "outputPrice": 3.82e-7,
+      "inputPrice": 1.5e-7,
+      "outputPrice": 4.7e-7,
       "maxCompletionTokens": 131072
     },
     {
@@ -6798,9 +6835,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.00000125,
-      "outputPrice": 0.0000050625,
-      "maxCompletionTokens": 471859
+      "inputPrice": 0.0000012,
+      "outputPrice": 0.000005,
+      "maxCompletionTokens": 262144
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -6846,8 +6883,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 5e-7,
+      "inputPrice": 3e-7,
+      "outputPrice": 0.000001,
       "maxCompletionTokens": 943718
     },
     {
@@ -7395,8 +7432,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.05e-7,
-      "outputPrice": 3.4e-7,
+      "inputPrice": 7.4e-8,
+      "outputPrice": 2.4e-7,
       "maxCompletionTokens": 131072
     },
     {
