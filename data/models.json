@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-15T23:03:36.884Z",
-  "modelCount": 463,
-  "paidModelCount": 446,
+  "updatedAt": "2026-12-16T14:21:42.734Z",
+  "modelCount": 464,
+  "paidModelCount": 447,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -116,8 +116,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5.5e-7,
-      "outputPrice": 0.000002,
+      "inputPrice": 6.6e-7,
+      "outputPrice": 0.00000198,
       "maxCompletionTokens": 393216
     },
     {
@@ -1410,9 +1410,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.2e-7,
-      "outputPrice": 8.9e-7,
-      "maxCompletionTokens": 16384
+      "inputPrice": 2.574e-7,
+      "outputPrice": 0.0000010287,
+      "maxCompletionTokens": 16000
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
@@ -1576,8 +1576,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6.6262e-7,
-      "outputPrice": 0.0000015592,
+      "inputPrice": 8.88188e-7,
+      "outputPrice": 0.0000015082,
       "maxCompletionTokens": 393216
     },
     {
@@ -1591,8 +1591,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5.5e-7,
-      "outputPrice": 0.000002,
+      "inputPrice": 6.6e-7,
+      "outputPrice": 0.00000198,
       "maxCompletionTokens": 393216
     },
     {
@@ -1623,8 +1623,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.6e-8,
-      "outputPrice": 5e-7,
+      "inputPrice": 4.5e-8,
+      "outputPrice": 2.5e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -2553,8 +2553,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.65e-8,
-      "outputPrice": 2.295e-7,
+      "inputPrice": 9e-8,
+      "outputPrice": 2.7e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -2667,6 +2667,23 @@
       "inputModalities": [
         "text",
         "image"
+      ],
+      "outputModalities": [
+        "text",
+        "audio"
+      ],
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "maxCompletionTokens": 65536
+    },
+    {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "created": 1797376078,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "audio"
       ],
       "outputModalities": [
         "text",
@@ -3015,11 +3032,11 @@
       ],
       "inputPrice": 1e-7,
       "outputPrice": 5e-7,
-      "maxCompletionTokens": 943718
+      "maxCompletionTokens": 524288
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "id": "meta/muse-ember-1.1",
+      "name": "Meta: Muse Ember 1.1",
       "created": 1796741635,
       "contextLength": 1048576,
       "inputModalities": [
@@ -3032,9 +3049,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0,
-      "outputPrice": 0,
-      "maxCompletionTokens": 524288
+      "inputPrice": 7e-8,
+      "outputPrice": 3.5e-7,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -3288,8 +3305,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-8,
-      "outputPrice": 3e-7,
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
       "maxCompletionTokens": 524288
     },
     {
@@ -6017,9 +6034,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.4e-7,
+      "inputPrice": 1.5e-7,
       "outputPrice": 0.000001,
-      "maxCompletionTokens": 81920
+      "maxCompletionTokens": 235929
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -6776,7 +6793,7 @@
       ],
       "inputPrice": 0.000001,
       "outputPrice": 0.0000027,
-      "maxCompletionTokens": 64000
+      "maxCompletionTokens": 943718
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -6961,8 +6978,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-7,
-      "outputPrice": 0.000001,
+      "inputPrice": 1.5e-7,
+      "outputPrice": 5e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -7025,8 +7042,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1e-8,
-      "outputPrice": 4e-8,
+      "inputPrice": 3e-8,
+      "outputPrice": 1.2e-7,
       "maxCompletionTokens": 131072
     },
     {
@@ -7388,8 +7405,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-7,
-      "outputPrice": 0.0000022,
+      "inputPrice": 4e-7,
+      "outputPrice": 0.00000175,
       "maxCompletionTokens": 131072
     },
     {
@@ -7448,8 +7465,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9.394e-7,
-      "outputPrice": 0.0000029524,
+      "inputPrice": 0.0000014,
+      "outputPrice": 0.0000044,
       "maxCompletionTokens": 131072
     },
     {
