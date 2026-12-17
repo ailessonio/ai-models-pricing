@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-16T14:21:42.734Z",
+  "updatedAt": "2026-12-17T09:48:21.034Z",
   "modelCount": 464,
   "paidModelCount": 447,
   "models": [
@@ -85,8 +85,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 6e-7,
+      "inputPrice": 3.4e-8,
+      "outputPrice": 4.6e-7,
       "maxCompletionTokens": 393216
     },
     {
@@ -1671,8 +1671,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 6e-7,
+      "inputPrice": 3.4e-8,
+      "outputPrice": 4.6e-7,
       "maxCompletionTokens": 393216
     },
     {
@@ -1688,8 +1688,8 @@
         "text"
       ],
       "inputPrice": 5e-8,
-      "outputPrice": 2e-7,
-      "maxCompletionTokens": 943718
+      "outputPrice": 1.5e-7,
+      "maxCompletionTokens": 384000
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -2553,8 +2553,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9e-8,
-      "outputPrice": 2.7e-7,
+      "inputPrice": 7.65e-8,
+      "outputPrice": 2.295e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -2843,8 +2843,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000004,
-      "outputPrice": 0.000022,
+      "inputPrice": 0.0000032,
+      "outputPrice": 0.0000176,
       "maxCompletionTokens": 28800
     },
     {
@@ -3898,9 +3898,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5e-7,
-      "outputPrice": 0.0000022,
-      "maxCompletionTokens": 16384
+      "inputPrice": 3e-7,
+      "outputPrice": 0.0000012,
+      "maxCompletionTokens": 235929
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -5918,9 +5918,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 9e-8,
+      "inputPrice": 1e-7,
       "outputPrice": 0.0000011,
-      "maxCompletionTokens": 16384
+      "maxCompletionTokens": 235929
     },
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -5934,9 +5934,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2e-7,
-      "outputPrice": 8.8e-7,
-      "maxCompletionTokens": 16384
+      "inputPrice": 2.1e-7,
+      "outputPrice": 0.0000019,
+      "maxCompletionTokens": 32768
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -6034,9 +6034,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 0.000001,
-      "maxCompletionTokens": 235929
+      "inputPrice": 6.5e-8,
+      "outputPrice": 7.5e-7,
+      "maxCompletionTokens": 131072
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -6051,9 +6051,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-7,
-      "outputPrice": 0.0000036,
-      "maxCompletionTokens": 64000
+      "inputPrice": 4.5e-7,
+      "outputPrice": 0.000003,
+      "maxCompletionTokens": 81920
     },
     {
       "id": "qwen/qwen3.5-9b",
@@ -6068,8 +6068,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.4e-8,
-      "outputPrice": 1.08e-7,
+      "inputPrice": 8.1e-8,
+      "outputPrice": 1.19e-7,
       "maxCompletionTokens": 40960
     },
     {
@@ -6534,7 +6534,7 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3e-7,
+      "inputPrice": 2.6e-7,
       "outputPrice": 0.000001,
       "maxCompletionTokens": 943718
     },
