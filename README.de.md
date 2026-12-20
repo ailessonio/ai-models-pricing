@@ -12,11 +12,12 @@ Vergleiche Ein- und Ausgabetokenpreise, Kontextfenster, Anbieter, Modalitäten u
 
 **[Modelle vergleichen und Kosten auf AILesson berechnen](https://ailesson.io/de/llm-price)**
 
-**Letzte Datenänderung:** 2026-12-19 · **450 kostenpflichtige Modelle** · **55 Anbieter**
+**Letzte Datenänderung:** 2026-12-20 · **452 kostenpflichtige Modelle** · **55 Anbieter**
 
 | Modell | Anbieter | Eingabe / 1 Mio. Token | Ausgabe / 1 Mio. Token | Kontext | Eingabemodalitäten | Veröffentlicht |
 | --- | --- | ---: | ---: | ---: | --- | ---: |
 | [Prime Intellect: INTELLECT-4](https://ailesson.io/de/llm-price/model/prime-intellect-intellect-4) | Prime Intellect | $0.10 | $0.40 | 1,048,576 | text | 2026-12-19 |
+| [Meta: Muse Glimmer 1.5](https://ailesson.io/de/llm-price/model/meta-muse-glimmer-1-5) | Meta | $0.30 | $1.20 | 1,048,576 | text, image, video | 2026-12-18 |
 | [Google: Gemini Helium Latest](https://ailesson.io/de/llm-price/model/~google-gemini-helium-latest) | Google | $1.50 | $7.50 | 1,048,576 | audio, file, image, text, video | 2026-12-18 |
 | [Google: Gemini Helium](https://ailesson.io/de/llm-price/model/google-gemini-helium) | Google | $1.50 | $7.50 | 1,048,576 | audio, file, image, text, video | 2026-12-18 |
 | [Google: Gemini Helium (batch)](https://ailesson.io/de/llm-price/model/google-gemini-helium-batch) | Google | $0.75 | $3.75 | 1,048,576 | audio, file, image, text, video | 2026-12-18 |
@@ -25,13 +26,14 @@ Vergleiche Ein- und Ausgabetokenpreise, Kontextfenster, Anbieter, Modalitäten u
 | [Nex AGI: Nex-IC](https://ailesson.io/de/llm-price/model/nex-agi-nex-ic) | Nex Agi | $0.60 | $2.40 | 262,144 | text, image | 2026-12-17 |
 | [MagicPath: Juice 1](https://ailesson.io/de/llm-price/model/juice-juice-1) | Juice | $3.20 | $17.60 | 32,000 | text, image | 2026-12-15 |
 | [DeepSeek: DeepSeek V4.1 Flash 1214](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1214) | DeepSeek | $0.034 | $0.60 | 1,048,576 | text, image | 2026-12-14 |
-| [DeepSeek: DeepSeek V4.1 Flash 1214 (batch)](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1214-batch) | DeepSeek | $0.048 | $0.19 | 1,048,576 | text, image | 2026-12-14 |
+| [DeepSeek: DeepSeek V4.1 Flash 1214 (batch)](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1214-batch) | DeepSeek | $0.05 | $0.15 | 1,048,576 | text, image | 2026-12-14 |
 | [DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1214-tee) | DeepSeek | $0.55 | $1.40 | 1,048,576 | text, image | 2026-12-14 |
 | [OpenAI: GPT-6.3 Astra](https://ailesson.io/de/llm-price/model/openai-gpt-6-3-astra) | OpenAI | $8.00 | $40.00 | 1,050,000 | file, image, text, audio | 2026-12-11 |
 | [OpenAI: GPT-6.3 Astra (batch)](https://ailesson.io/de/llm-price/model/openai-gpt-6-3-astra-batch) | OpenAI | $4.00 | $20.00 | 1,050,000 | file, image, text, audio | 2026-12-11 |
 | [Google: Nano Banana 3](https://ailesson.io/de/llm-price/model/google-gemini-nano-banana-3) | Google | $1.50 | $7.50 | 131,072 | image, text | 2026-12-08 |
 | [Meta: Muse Ember 1.1](https://ailesson.io/de/llm-price/model/meta-muse-ember-1-1) | Meta | $0.07 | $0.35 | 1,048,576 | text, image, video, file, audio | 2026-12-08 |
 | [Qwen: Qwen4 35B A3B](https://ailesson.io/de/llm-price/model/qwen-qwen4-35b-a3b) | Qwen | $0.02 | $0.15 | 1,048,576 | text, image, video | 2026-12-04 |
+| [Qwen: Qwen4 35B A3B (batch)](https://ailesson.io/de/llm-price/model/qwen-qwen4-35b-a3b-batch) | Qwen | $0.03 | $0.18 | 1,048,576 | text, image, video | 2026-12-04 |
 | [Qwen: Qwen4 35B A3B (TEE)](https://ailesson.io/de/llm-price/model/qwen-qwen4-35b-a3b-tee) | Qwen | $0.029 | $0.175 | 1,048,576 | text, image, video | 2026-12-04 |
 | [MiniMax: MiniMax M4](https://ailesson.io/de/llm-price/model/minimax-minimax-m4) | MiniMax | $0.80 | $3.10 | 1,048,576 | text, image, video | 2026-12-03 |
 | [Z.ai: GLM 5.4](https://ailesson.io/de/llm-price/model/z-ai-glm-5-4) | Z.ai | $1.40 | $4.40 | 1,048,576 | text, image, video | 2026-12-02 |
@@ -94,7 +96,7 @@ Vergleiche Ein- und Ausgabetokenpreise, Kontextfenster, Anbieter, Modalitäten u
 | [MoonshotAI: Kimi K3.1 Pro](https://ailesson.io/de/llm-price/model/moonshotai-kimi-k3-1-pro) | Moonshot AI | $0.207 | $8.10 | 1,048,576 | text, image, video | 2026-10-23 |
 | [MoonshotAI: Kimi K3.1 Pro (batch)](https://ailesson.io/de/llm-price/model/moonshotai-kimi-k3-1-pro-batch) | Moonshot AI | $0.372 | $5.583 | 1,048,576 | text, image, video | 2026-10-23 |
 | [MiniMax: MiniMax M3.1 Flash](https://ailesson.io/de/llm-price/model/minimax-minimax-m3-1-flash) | MiniMax | $0.15 | $0.60 | 1,048,576 | text, image, video | 2026-10-19 |
-| [DeepSeek: DeepSeek V4.1 Flash 1017](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.10 | $0.40 | 1,048,576 | text, image | 2026-10-17 |
+| [DeepSeek: DeepSeek V4.1 Flash 1017](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.098 | $0.294 | 1,048,576 | text, image | 2026-10-17 |
 | [DeepSeek: DeepSeek V4.1 Flash 1017 (batch)](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1017-batch) | DeepSeek | $0.035 | $0.149 | 1,048,576 | text, image | 2026-10-17 |
 | [DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)](https://ailesson.io/de/llm-price/model/deepseek-deepseek-v4-1-flash-1017-tee) | DeepSeek | $0.30 | $1.20 | 1,048,576 | text, image | 2026-10-17 |
 | [Elorian: Glimpse](https://ailesson.io/de/llm-price/model/elorian-glimpse) | Elorian | $0.60 | $3.00 | 262,144 | text, image, video | 2026-10-17 |
@@ -273,7 +275,7 @@ Vergleiche Ein- und Ausgabetokenpreise, Kontextfenster, Anbieter, Modalitäten u
 | [Anthropic: Claude Sonnet Latest](https://ailesson.io/de/llm-price/model/~anthropic-claude-sonnet-latest) | Anthropic | $2.00 | $10.00 | 1,000,000 | text, image, file | 2026-04-27 |
 | [Qwen: Qwen3.5 Plus 2026-04-20](https://ailesson.io/de/llm-price/model/qwen-qwen3-5-plus-20260420) | Qwen | $0.30 | $1.80 | 1,000,000 | text, image, video | 2026-04-27 |
 | [Qwen: Qwen3.6 Flash](https://ailesson.io/de/llm-price/model/qwen-qwen3-6-flash) | Qwen | $0.1875 | $1.125 | 1,000,000 | text, image, video | 2026-04-27 |
-| [Qwen: Qwen3.6 35B A3B](https://ailesson.io/de/llm-price/model/qwen-qwen3-6-35b-a3b) | Qwen | $0.117 | $0.878 | 262,144 | text, image, video | 2026-04-27 |
+| [Qwen: Qwen3.6 35B A3B](https://ailesson.io/de/llm-price/model/qwen-qwen3-6-35b-a3b) | Qwen | $0.12 | $0.90 | 262,144 | text, image, video | 2026-04-27 |
 | [Qwen: Qwen3.6 27B](https://ailesson.io/de/llm-price/model/qwen-qwen3-6-27b) | Qwen | $0.45 | $3.20 | 262,144 | text, image, video | 2026-04-27 |
 | [Qwen: Qwen3.6 27B (TEE)](https://ailesson.io/de/llm-price/model/qwen-qwen3-6-27b-tee) | Qwen | $0.31 | $3.04 | 262,144 | text, image, video | 2026-04-27 |
 | [OpenAI: GPT-5.5 Pro](https://ailesson.io/de/llm-price/model/openai-gpt-5-5-pro) | OpenAI | $30.00 | $180.00 | 1,050,000 | file, image, text | 2026-04-24 |
@@ -315,7 +317,7 @@ Vergleiche Ein- und Ausgabetokenpreise, Kontextfenster, Anbieter, Modalitäten u
 | [Google: Gemini 3.1 Flash Lite Preview](https://ailesson.io/de/llm-price/model/google-gemini-3-1-flash-lite-preview) | Google | $0.25 | $1.50 | 1,048,576 | text, image, video, file, audio | 2026-03-03 |
 | [ByteDance Seed: Seed-2.0-Mini](https://ailesson.io/de/llm-price/model/bytedance-seed-seed-2-0-mini) | Bytedance Seed | $0.10 | $0.40 | 262,144 | text, image, video | 2026-02-26 |
 | [Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)](https://ailesson.io/de/llm-price/model/google-gemini-3-1-flash-image-preview) | Google | $0.50 | $3.00 | 65,536 | image, text | 2026-02-26 |
-| [Qwen: Qwen3.5-35B-A3B](https://ailesson.io/de/llm-price/model/qwen-qwen3-5-35b-a3b) | Qwen | $0.065 | $0.75 | 262,144 | text, image, video | 2026-02-25 |
+| [Qwen: Qwen3.5-35B-A3B](https://ailesson.io/de/llm-price/model/qwen-qwen3-5-35b-a3b) | Qwen | $0.15 | $1.00 | 262,144 | text, image, video | 2026-02-25 |
 | [Qwen: Qwen3.5-27B](https://ailesson.io/de/llm-price/model/qwen-qwen3-5-27b) | Qwen | $0.26 | $2.60 | 262,144 | text, image, video | 2026-02-25 |
 | [Qwen: Qwen3.5-27B (TEE)](https://ailesson.io/de/llm-price/model/qwen-qwen3-5-27b-tee) | Qwen | $0.225 | $1.88 | 262,144 | text, image, video | 2026-02-25 |
 | [Qwen: Qwen3.5-122B-A10B](https://ailesson.io/de/llm-price/model/qwen-qwen3-5-122b-a10b) | Qwen | $0.26 | $2.08 | 262,144 | text, image, video | 2026-02-25 |
@@ -334,7 +336,7 @@ Vergleiche Ein- und Ausgabetokenpreise, Kontextfenster, Anbieter, Modalitäten u
 | [Anthropic: Claude Opus 4.6](https://ailesson.io/de/llm-price/model/anthropic-claude-opus-4-6) | Anthropic | $5.00 | $25.00 | 1,000,000 | text, image, file | 2026-02-04 |
 | [Anthropic: Claude Opus 4.6 (batch)](https://ailesson.io/de/llm-price/model/anthropic-claude-opus-4-6-batch) | Anthropic | $2.50 | $12.50 | 1,000,000 | text, image, file | 2026-02-04 |
 | [Qwen: Qwen3 Coder Next](https://ailesson.io/de/llm-price/model/qwen-qwen3-coder-next) | Qwen | $0.12 | $0.80 | 262,144 | text | 2026-02-04 |
-| [MoonshotAI: Kimi K2.5](https://ailesson.io/de/llm-price/model/moonshotai-kimi-k2-5) | Moonshot AI | $0.50 | $2.50 | 262,144 | text, image | 2026-01-27 |
+| [MoonshotAI: Kimi K2.5](https://ailesson.io/de/llm-price/model/moonshotai-kimi-k2-5) | Moonshot AI | $0.60 | $3.00 | 262,144 | text, image | 2026-01-27 |
 | [Writer: Palmyra X5](https://ailesson.io/de/llm-price/model/writer-palmyra-x5) | Writer | $0.60 | $6.00 | 1,040,000 | text | 2026-01-21 |
 | [OpenAI: GPT Audio](https://ailesson.io/de/llm-price/model/openai-gpt-audio) | OpenAI | $2.50 | $10.00 | 128,000 | text, audio | 2026-01-19 |
 | [OpenAI: GPT Audio Mini](https://ailesson.io/de/llm-price/model/openai-gpt-audio-mini) | OpenAI | $0.60 | $2.40 | 128,000 | text, audio | 2026-01-19 |
