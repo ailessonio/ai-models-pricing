@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-21T10:32:42.635Z",
-  "modelCount": 471,
-  "paidModelCount": 453,
+  "updatedAt": "2026-12-22T10:11:50.340Z",
+  "modelCount": 479,
+  "paidModelCount": 461,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -85,8 +85,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.2e-8,
-      "outputPrice": 3.5e-7,
+      "inputPrice": 3.4e-8,
+      "outputPrice": 4.6e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -277,9 +277,26 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.07e-7,
-      "outputPrice": 0.0000081,
-      "maxCompletionTokens": 693000
+      "inputPrice": 2.298e-7,
+      "outputPrice": 0.000008991,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "created": 1796047803,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "~openai/gpt-astra-latest",
@@ -412,8 +429,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.2e-8,
-      "outputPrice": 1.84e-7,
+      "inputPrice": 1.1e-7,
+      "outputPrice": 6e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -463,6 +480,21 @@
       ],
       "inputPrice": 0,
       "outputPrice": 0,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "~z-ai/glm-latest:tee",
+      "name": "Z.ai: GLM Latest (TEE)",
+      "created": 1787151053,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.0000018,
+      "outputPrice": 0.00000575,
       "maxCompletionTokens": 943718
     },
     {
@@ -581,8 +613,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5e-7,
-      "outputPrice": 0.0000015,
+      "inputPrice": 4.5e-7,
+      "outputPrice": 0.00000135,
       "maxCompletionTokens": 131072
     },
     {
@@ -1125,6 +1157,23 @@
       "maxCompletionTokens": 128000
     },
     {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "created": 1797877359,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
+      "maxCompletionTokens": 128000
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "name": "Anthropic: Claude Sonnet 4.5",
       "created": 1759161676,
@@ -1244,6 +1293,23 @@
       "maxCompletionTokens": 128000
     },
     {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "created": 1797877358,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000002,
+      "outputPrice": 0.00001,
+      "maxCompletionTokens": 128000
+    },
+    {
       "id": "baidu/ernie-5.5-flash-preview",
       "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "created": 1794333533,
@@ -1351,8 +1417,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2e-7,
-      "outputPrice": 9e-7,
+      "inputPrice": 1e-7,
+      "outputPrice": 4.5e-7,
       "maxCompletionTokens": 8192
     },
     {
@@ -1703,8 +1769,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.2e-8,
-      "outputPrice": 3.5e-7,
+      "inputPrice": 3.4e-8,
+      "outputPrice": 4.6e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -1720,7 +1786,7 @@
         "text"
       ],
       "inputPrice": 4.5e-8,
-      "outputPrice": 1.91e-7,
+      "outputPrice": 1.96e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -2622,9 +2688,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5e-8,
-      "outputPrice": 1e-7,
-      "maxCompletionTokens": 16384
+      "inputPrice": 4e-8,
+      "outputPrice": 5e-8,
+      "maxCompletionTokens": 117964
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -2639,8 +2705,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5.625e-8,
-      "outputPrice": 1.6875e-7,
+      "inputPrice": 6.375e-8,
+      "outputPrice": 1.9125e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -3391,7 +3457,7 @@
       ],
       "inputPrice": 8e-7,
       "outputPrice": 0.0000031,
-      "maxCompletionTokens": 524288
+      "maxCompletionTokens": 943718
     },
     {
       "id": "mistralai/codestral-2508",
@@ -3844,9 +3910,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.07e-7,
-      "outputPrice": 0.0000081,
-      "maxCompletionTokens": 693000
+      "inputPrice": 2.298e-7,
+      "outputPrice": 0.000008991,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -3863,6 +3929,23 @@
       ],
       "inputPrice": 3.72e-7,
       "outputPrice": 0.000005583,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "created": 1792778188,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000004,
+      "outputPrice": 0.00002,
       "maxCompletionTokens": 943718
     },
     {
@@ -5421,6 +5504,21 @@
       "maxCompletionTokens": 128000
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "created": 1797888342,
+      "contextLength": 1050000,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.00004,
+      "outputPrice": 0.0002,
+      "maxCompletionTokens": 128000
+    },
+    {
       "id": "openai/gpt-6.2-sol",
       "name": "OpenAI: GPT-6.2 Sol",
       "created": 1794938371,
@@ -5586,8 +5684,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.7e-8,
-      "outputPrice": 1.7e-7,
+      "inputPrice": 9e-8,
+      "outputPrice": 3.6e-7,
       "maxCompletionTokens": 117964
     },
     {
@@ -6317,8 +6415,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.17e-7,
-      "outputPrice": 8.78e-7,
+      "inputPrice": 1.2e-7,
+      "outputPrice": 9e-7,
       "maxCompletionTokens": 65536
     },
     {
@@ -6941,6 +7039,23 @@
       "inputPrice": 0.000001,
       "outputPrice": 0.0000027,
       "maxCompletionTokens": 64000
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "created": 1797869677,
+      "contextLength": 4194304,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 5e-8,
+      "outputPrice": 2.5e-7,
+      "maxCompletionTokens": 32768
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -7627,8 +7742,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6.97e-8,
-      "outputPrice": 0.0000014,
+      "inputPrice": 7.74e-8,
+      "outputPrice": 0.000001554,
       "maxCompletionTokens": 943718
     },
     {
@@ -7644,8 +7759,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.2e-8,
-      "outputPrice": 1.84e-7,
+      "inputPrice": 1.1e-7,
+      "outputPrice": 6e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -7759,6 +7874,21 @@
       ],
       "inputPrice": 0,
       "outputPrice": 0,
+      "maxCompletionTokens": 943718
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "Z.ai: GLM 5.3 (TEE)",
+      "created": 1787086655,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.0000018,
+      "outputPrice": 0.00000575,
       "maxCompletionTokens": 943718
     },
     {
