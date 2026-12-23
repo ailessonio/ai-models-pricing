@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-22T10:11:50.340Z",
+  "updatedAt": "2026-12-23T09:57:44.614Z",
   "modelCount": 479,
   "paidModelCount": 461,
   "models": [
@@ -429,8 +429,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.1e-7,
-      "outputPrice": 6e-7,
+      "inputPrice": 7.5e-8,
+      "outputPrice": 2.5e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -613,8 +613,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.5e-7,
-      "outputPrice": 0.00000135,
+      "inputPrice": 4.48e-7,
+      "outputPrice": 0.000001357,
       "maxCompletionTokens": 131072
     },
     {
@@ -1174,6 +1174,23 @@
       "maxCompletionTokens": 128000
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "created": 1797877359,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000002,
+      "outputPrice": 0.00001,
+      "maxCompletionTokens": 128000
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "name": "Anthropic: Claude Sonnet 4.5",
       "created": 1759161676,
@@ -1307,6 +1324,23 @@
       ],
       "inputPrice": 0.000002,
       "outputPrice": 0.00001,
+      "maxCompletionTokens": 128000
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "created": 1797877358,
+      "contextLength": 1000000,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.000001,
+      "outputPrice": 0.000005,
       "maxCompletionTokens": 128000
     },
     {
@@ -1785,8 +1819,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.5e-8,
-      "outputPrice": 1.96e-7,
+      "inputPrice": 3.9e-8,
+      "outputPrice": 1.49e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -2594,6 +2628,23 @@
       "maxCompletionTokens": 65536
     },
     {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Google: Nano Banana 3 (batch)",
+      "created": 1796749366,
+      "contextLength": 131072,
+      "inputModalities": [
+        "image",
+        "text"
+      ],
+      "outputModalities": [
+        "image",
+        "text"
+      ],
+      "inputPrice": 7.5e-7,
+      "outputPrice": 0.00000375,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "google/gemini-omni-1.1-flash",
       "name": "Google: Gemini Omni 1.1 Flash",
       "created": 1793825668,
@@ -2874,21 +2925,6 @@
       "inputPrice": 6e-8,
       "outputPrice": 1.5e-7,
       "maxCompletionTokens": 117964
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "created": 1784818580,
-      "contextLength": 262144,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 2.1e-8,
-      "outputPrice": 6.3e-8,
-      "maxCompletionTokens": 32768
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -3184,7 +3220,7 @@
       ],
       "inputPrice": 1e-7,
       "outputPrice": 5e-7,
-      "maxCompletionTokens": 524288
+      "maxCompletionTokens": 943718
     },
     {
       "id": "meta/muse-ember-1.1",
@@ -4022,36 +4058,6 @@
       ],
       "inputPrice": 6e-7,
       "outputPrice": 0.0000024,
-      "maxCompletionTokens": 235929
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "name": "Nous: Hermes 4 405B",
-      "created": 1756235463,
-      "contextLength": 131072,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.000001,
-      "outputPrice": 0.000003,
-      "maxCompletionTokens": 117964
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "created": 1765731275,
-      "contextLength": 262144,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 6e-8,
-      "outputPrice": 2.4e-7,
       "maxCompletionTokens": 235929
     },
     {
@@ -4972,8 +4978,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000005,
-      "outputPrice": 0.00003,
+      "inputPrice": 0.0000055,
+      "outputPrice": 0.000033,
       "maxCompletionTokens": 128000
     },
     {
@@ -5781,6 +5787,22 @@
       "maxCompletionTokens": 943718
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "maxCompletionTokens": 943718
+    },
+    {
       "id": "perceptron/perceptron-mk1",
       "name": "Perceptron: Perceptron Mk1",
       "created": 1778597029,
@@ -6163,9 +6185,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1e-7,
+      "inputPrice": 9e-8,
       "outputPrice": 0.0000011,
-      "maxCompletionTokens": 235929
+      "maxCompletionTokens": 16384
     },
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -6279,9 +6301,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6.5e-8,
-      "outputPrice": 7.5e-7,
-      "maxCompletionTokens": 131072
+      "inputPrice": 1.5e-7,
+      "outputPrice": 0.000001,
+      "maxCompletionTokens": 235929
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -6581,7 +6603,7 @@
       ],
       "inputPrice": 4e-8,
       "outputPrice": 0.00000125,
-      "maxCompletionTokens": 65536
+      "maxCompletionTokens": 235929
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -6975,21 +6997,6 @@
       "inputPrice": 4e-8,
       "outputPrice": 0,
       "maxCompletionTokens": 4000
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "created": 1797356898,
-      "contextLength": 100000,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0,
-      "outputPrice": 0,
-      "maxCompletionTokens": 90000
     },
     {
       "id": "scaledown/toolcall:free",
@@ -7759,8 +7766,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.1e-7,
-      "outputPrice": 6e-7,
+      "inputPrice": 7.5e-8,
+      "outputPrice": 2.5e-7,
       "maxCompletionTokens": 943718
     },
     {
