@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-26T09:57:16.483Z",
-  "modelCount": 481,
-  "paidModelCount": 463,
+  "updatedAt": "2026-12-27T10:15:16.620Z",
+  "modelCount": 486,
+  "paidModelCount": 468,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -101,9 +101,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.1e-7,
-      "outputPrice": 0.0000011,
-      "maxCompletionTokens": 65536
+      "inputPrice": 2e-7,
+      "outputPrice": 0.00000105,
+      "maxCompletionTokens": 393216
     },
     {
       "id": "~deepseek/deepseek-pro-latest",
@@ -248,23 +248,6 @@
       "maxCompletionTokens": 943718
     },
     {
-      "id": "~moonshotai/kimi-latest:tee",
-      "name": "MoonshotAI: Kimi Latest (TEE)",
-      "created": 1777318428,
-      "contextLength": 1048576,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.0000023,
-      "outputPrice": 0.000012,
-      "maxCompletionTokens": 65535
-    },
-    {
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
       "created": 1796047803,
@@ -294,9 +277,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000004,
-      "outputPrice": 0.00002,
-      "maxCompletionTokens": 943718
+      "inputPrice": 0.000002,
+      "outputPrice": 0.00001,
+      "maxCompletionTokens": 65535
     },
     {
       "id": "~openai/gpt-astra-latest",
@@ -1637,6 +1620,21 @@
       "maxCompletionTokens": 147456
     },
     {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+      "created": 1764594642,
+      "contextLength": 163840,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 2.6e-7,
+      "outputPrice": 4.2e-7,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
       "created": 1777000666,
@@ -1755,8 +1753,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.5e-8,
-      "outputPrice": 2.5e-7,
+      "inputPrice": 4e-8,
+      "outputPrice": 3e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -1787,9 +1785,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.1e-7,
-      "outputPrice": 0.0000011,
-      "maxCompletionTokens": 65536
+      "inputPrice": 3e-7,
+      "outputPrice": 0.0000012,
+      "maxCompletionTokens": 943718
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -1835,9 +1833,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.1e-7,
-      "outputPrice": 0.0000011,
-      "maxCompletionTokens": 65536
+      "inputPrice": 2e-7,
+      "outputPrice": 0.00000105,
+      "maxCompletionTokens": 393216
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -2724,8 +2722,8 @@
         "text"
       ],
       "inputPrice": 8e-8,
-      "outputPrice": 1.6e-7,
-      "maxCompletionTokens": 16384
+      "outputPrice": 4.5e-7,
+      "maxCompletionTokens": 117964
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -2807,8 +2805,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.9e-8,
-      "outputPrice": 1.48e-7,
+      "inputPrice": 2e-7,
+      "outputPrice": 4e-7,
       "maxCompletionTokens": 16384
     },
     {
@@ -3723,6 +3721,21 @@
       "maxCompletionTokens": 16384
     },
     {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral: Mistral Nemo (TEE)",
+      "created": 1721347200,
+      "contextLength": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 3e-8,
+      "outputPrice": 3e-8,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "created": 1738255409,
@@ -3917,23 +3930,6 @@
       "maxCompletionTokens": 16384
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "MoonshotAI: Kimi K3 (TEE)",
-      "created": 1784215858,
-      "contextLength": 1048576,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 0.0000023,
-      "outputPrice": 0.000012,
-      "maxCompletionTokens": 65535
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "created": 1792778188,
@@ -3980,9 +3976,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.000004,
-      "outputPrice": 0.00002,
-      "maxCompletionTokens": 943718
+      "inputPrice": 0.000002,
+      "outputPrice": 0.00001,
+      "maxCompletionTokens": 65535
     },
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -5727,6 +5723,21 @@
       "maxCompletionTokens": 117964
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "name": "OpenAI: gpt-oss-120b (TEE)",
+      "created": 1754414231,
+      "contextLength": 131072,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 9e-8,
+      "outputPrice": 3.6e-7,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "openai/gpt-oss-20b",
       "name": "OpenAI: gpt-oss-20b",
       "created": 1754414229,
@@ -6112,9 +6123,24 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1e-7,
+      "inputPrice": 9e-8,
       "outputPrice": 3e-7,
       "maxCompletionTokens": 235929
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "created": 1753806965,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 1e-7,
+      "outputPrice": 3.2e-7,
+      "maxCompletionTokens": 65536
     },
     {
       "id": "qwen/qwen3-32b",
@@ -6192,6 +6218,21 @@
       "maxCompletionTokens": 235929
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen: Qwen3 Coder Next (TEE)",
+      "created": 1770164101,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 1.1e-7,
+      "outputPrice": 8e-7,
+      "maxCompletionTokens": 65536
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "name": "Qwen: Qwen3 Next 80B A3B Instruct",
       "created": 1757612213,
@@ -6236,6 +6277,22 @@
       ],
       "inputPrice": 1.5e-7,
       "outputPrice": 6e-7,
+      "maxCompletionTokens": 16384
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+      "created": 1759794476,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 1.7e-7,
+      "outputPrice": 6.5e-7,
       "maxCompletionTokens": 16384
     },
     {
@@ -6584,8 +6641,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 6e-8,
-      "outputPrice": 0.00000196,
+      "inputPrice": 4e-8,
+      "outputPrice": 0.0000023,
       "maxCompletionTokens": 235929
     },
     {
@@ -7187,6 +7244,22 @@
       ],
       "inputPrice": 3.5e-8,
       "outputPrice": 1.405e-7,
+      "maxCompletionTokens": 65536
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "created": 1798084902,
+      "contextLength": 1048576,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 1.5e-7,
+      "outputPrice": 6e-7,
       "maxCompletionTokens": 65536
     },
     {

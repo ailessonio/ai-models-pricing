@@ -12,12 +12,13 @@
 
 **[在 AILesson 比较模型并计算成本](https://ailesson.io/zh/llm-price)**
 
-**数据最近变化:** 2026-12-26 · **463 个付费模型** · **55 个提供商**
+**数据最近变化:** 2026-12-27 · **468 个付费模型** · **55 个提供商**
 
 | 模型 | 提供商 | 输入 / 100 万 Token | 输出 / 100 万 Token | 上下文 | 输入模态 | 发布日期 |
 | --- | --- | ---: | ---: | ---: | --- | ---: |
 | [MoonshotAI: Kimi K3.2 Flash](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-2-flash) | Moonshot AI | $0.30 | $1.20 | 1,048,576 | text, image, video | 2026-12-25 |
 | [Tencent: Hy4.1 flash](https://ailesson.io/zh/llm-price/model/tencent-hy4-1-flash) | Tencent | $0.035 | $0.1405 | 1,048,576 | text, image | 2026-12-24 |
+| [Tencent: Hy4.1 flash (TEE)](https://ailesson.io/zh/llm-price/model/tencent-hy4-1-flash-tee) | Tencent | $0.15 | $0.60 | 1,048,576 | text, image | 2026-12-24 |
 | [OpenAI: GPT-6.2 Cyber](https://ailesson.io/zh/llm-price/model/openai-gpt-6-2-cyber) | OpenAI | $40.00 | $200.00 | 1,050,000 | text | 2026-12-21 |
 | [Anthropic: Claude Opus 5.6](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-5-6) | Anthropic | $4.00 | $20.00 | 1,000,000 | text, image, file | 2026-12-21 |
 | [Anthropic: Claude Opus 5.6 (batch)](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-5-6-batch) | Anthropic | $2.00 | $10.00 | 1,000,000 | text, image, file | 2026-12-21 |
@@ -36,7 +37,7 @@
 | [ScaleDown: Toolcall Fast](https://ailesson.io/zh/llm-price/model/scaledown-toolcall-fast) | Scaledown | $0.04 | $0.00 | 100,000 | text | 2026-12-15 |
 | [DeepSeek: DeepSeek V4.1 Flash 1214](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1214) | DeepSeek | $0.02 | $0.10 | 1,048,576 | text, image | 2026-12-14 |
 | [DeepSeek: DeepSeek V4.1 Flash 1214 (batch)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1214-batch) | DeepSeek | $0.026 | $0.151 | 1,048,576 | text, image | 2026-12-14 |
-| [DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1214-tee) | DeepSeek | $0.21 | $1.10 | 1,048,576 | text, image | 2026-12-14 |
+| [DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1214-tee) | DeepSeek | $0.20 | $1.05 | 1,048,576 | text, image | 2026-12-14 |
 | [OpenAI: GPT-6.3 Astra](https://ailesson.io/zh/llm-price/model/openai-gpt-6-3-astra) | OpenAI | $8.00 | $40.00 | 1,050,000 | file, image, text, audio | 2026-12-11 |
 | [OpenAI: GPT-6.3 Astra (batch)](https://ailesson.io/zh/llm-price/model/openai-gpt-6-3-astra-batch) | OpenAI | $4.00 | $20.00 | 1,050,000 | file, image, text, audio | 2026-12-11 |
 | [Google: Nano Banana 3](https://ailesson.io/zh/llm-price/model/google-gemini-nano-banana-3) | Google | $1.50 | $7.50 | 131,072 | image, text | 2026-12-08 |
@@ -53,7 +54,7 @@
 | [Google: Gemini Carbon Latest](https://ailesson.io/zh/llm-price/model/~google-gemini-carbon-latest) | Google | $4.00 | $20.00 | 1,048,576 | audio, file, image, text, video | 2026-11-30 |
 | [Google: Gemini Neon Latest](https://ailesson.io/zh/llm-price/model/~google-gemini-neon-latest) | Google | $3.00 | $15.00 | 1,048,576 | audio, file, image, text, video | 2026-11-30 |
 | [MoonshotAI: Kimi Pro Latest](https://ailesson.io/zh/llm-price/model/~moonshotai-kimi-pro-latest) | Moonshot AI | $0.30 | $8.00 | 1,048,576 | text, image, video | 2026-11-30 |
-| [MoonshotAI: Kimi Pro Latest (TEE)](https://ailesson.io/zh/llm-price/model/~moonshotai-kimi-pro-latest-tee) | Moonshot AI | $4.00 | $20.00 | 1,048,576 | text, image, video | 2026-11-30 |
+| [MoonshotAI: Kimi Pro Latest (TEE)](https://ailesson.io/zh/llm-price/model/~moonshotai-kimi-pro-latest-tee) | Moonshot AI | $2.00 | $10.00 | 1,048,576 | text, image, video | 2026-11-30 |
 | [StepFun: Step 5](https://ailesson.io/zh/llm-price/model/stepfun-step-5) | Stepfun | $1.00 | $2.70 | 1,048,576 | text, image, video | 2026-11-30 |
 | [inclusionAI: LingSante 3.1 Air VL](https://ailesson.io/zh/llm-price/model/inclusionai-lingsante-3-1-air-vl) | Inclusionai | $0.12 | $0.36 | 131,072 | text, image | 2026-11-26 |
 | [inclusionAI: Ling 3.2 Air](https://ailesson.io/zh/llm-price/model/inclusionai-ling-3-2-air) | Inclusionai | $0.50 | $1.00 | 262,144 | text, image | 2026-11-25 |
@@ -107,11 +108,11 @@
 | [OpenAI: GPT-6.1 Terra (batch)](https://ailesson.io/zh/llm-price/model/openai-gpt-6-1-terra-batch) | OpenAI | $0.50 | $2.50 | 1,050,000 | file, image, text | 2026-10-26 |
 | [MoonshotAI: Kimi K3.1 Pro](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-1-pro) | Moonshot AI | $0.30 | $8.00 | 1,048,576 | text, image, video | 2026-10-23 |
 | [MoonshotAI: Kimi K3.1 Pro (batch)](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-1-pro-batch) | Moonshot AI | $0.372 | $5.583 | 1,048,576 | text, image, video | 2026-10-23 |
-| [MoonshotAI: Kimi K3.1 Pro (TEE)](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-1-pro-tee) | Moonshot AI | $4.00 | $20.00 | 1,048,576 | text, image, video | 2026-10-23 |
+| [MoonshotAI: Kimi K3.1 Pro (TEE)](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-1-pro-tee) | Moonshot AI | $2.00 | $10.00 | 1,048,576 | text, image, video | 2026-10-23 |
 | [MiniMax: MiniMax M3.1 Flash](https://ailesson.io/zh/llm-price/model/minimax-minimax-m3-1-flash) | MiniMax | $0.15 | $0.60 | 1,048,576 | text, image, video | 2026-10-19 |
-| [DeepSeek: DeepSeek V4.1 Flash 1017](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.045 | $0.25 | 1,048,576 | text, image | 2026-10-17 |
+| [DeepSeek: DeepSeek V4.1 Flash 1017](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.04 | $0.30 | 1,048,576 | text, image | 2026-10-17 |
 | [DeepSeek: DeepSeek V4.1 Flash 1017 (batch)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1017-batch) | DeepSeek | $0.035 | $0.149 | 1,048,576 | text, image | 2026-10-17 |
-| [DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1017-tee) | DeepSeek | $0.21 | $1.10 | 1,048,576 | text, image | 2026-10-17 |
+| [DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v4-1-flash-1017-tee) | DeepSeek | $0.30 | $1.20 | 1,048,576 | text, image | 2026-10-17 |
 | [Elorian: Glimpse](https://ailesson.io/zh/llm-price/model/elorian-glimpse) | Elorian | $0.60 | $3.00 | 262,144 | text, image, video | 2026-10-17 |
 | [Reflection: Beam 1.0 501B A23B](https://ailesson.io/zh/llm-price/model/reflection-beam-1-0-501b-a23b) | Reflection | $0.125 | $0.40 | 1,048,576 | text | 2026-10-16 |
 | [PrismML: Ternary Bonsai 2 9B](https://ailesson.io/zh/llm-price/model/prism-ml-ternary-bonsai-2-9b) | Prism Ml | $0.08 | $0.13 | 262,144 | text, image | 2026-10-16 |
@@ -162,7 +163,7 @@
 | [Z.ai: GLM 5.3 FlashX](https://ailesson.io/zh/llm-price/model/z-ai-glm-5-3-flashx) | Z.ai | $0.37 | $1.25 | 1,048,576 | text, image, video | 2026-09-18 |
 | [DeepSeek: DeepSeek Pro Latest](https://ailesson.io/zh/llm-price/model/~deepseek-deepseek-pro-latest) | DeepSeek | $1.32 | $3.96 | 1,048,576 | text | 2026-09-14 |
 | [DeepSeek: DeepSeek Flash Latest](https://ailesson.io/zh/llm-price/model/~deepseek-deepseek-flash-latest) | DeepSeek | $0.02 | $0.10 | 1,048,576 | text, image | 2026-09-14 |
-| [DeepSeek: DeepSeek Flash Latest (TEE)](https://ailesson.io/zh/llm-price/model/~deepseek-deepseek-flash-latest-tee) | DeepSeek | $0.21 | $1.10 | 1,048,576 | text, image | 2026-09-14 |
+| [DeepSeek: DeepSeek Flash Latest (TEE)](https://ailesson.io/zh/llm-price/model/~deepseek-deepseek-flash-latest-tee) | DeepSeek | $0.20 | $1.05 | 1,048,576 | text, image | 2026-09-14 |
 | [Inference.net: Schematron V2 Turbo](https://ailesson.io/zh/llm-price/model/inference-net-schematron-v2-turbo) | Inference Net | $0.03 | $0.15 | 128,000 | text | 2026-09-12 |
 | [Inference.net: Schematron V2 Small](https://ailesson.io/zh/llm-price/model/inference-net-schematron-v2-small) | Inference Net | $0.05 | $0.23 | 128,000 | text | 2026-09-12 |
 | [OpenAI: GPT Astra Latest](https://ailesson.io/zh/llm-price/model/~openai-gpt-astra-latest) | OpenAI | $8.00 | $40.00 | 1,050,000 | file, image, text, audio | 2026-09-11 |
@@ -200,7 +201,7 @@
 | [Z.ai: GLM 5.3](https://ailesson.io/zh/llm-price/model/z-ai-glm-5-3) | Z.ai | $0.45 | $2.00 | 1,048,576 | text | 2026-08-18 |
 | [Z.ai: GLM 5.3 (batch)](https://ailesson.io/zh/llm-price/model/z-ai-glm-5-3-batch) | Z.ai | $0.28 | $1.249 | 1,048,576 | text | 2026-08-18 |
 | [Z.ai: GLM 5.3 (TEE)](https://ailesson.io/zh/llm-price/model/z-ai-glm-5-3-tee) | Z.ai | $1.80 | $5.75 | 1,048,576 | text | 2026-08-18 |
-| [Qwen: Qwen3.8 27B](https://ailesson.io/zh/llm-price/model/qwen-qwen3-8-27b) | Qwen | $0.06 | $1.96 | 1,024,000 | text, image, video | 2026-08-14 |
+| [Qwen: Qwen3.8 27B](https://ailesson.io/zh/llm-price/model/qwen-qwen3-8-27b) | Qwen | $0.04 | $2.30 | 1,024,000 | text, image, video | 2026-08-14 |
 | [Qwen: Qwen3.8 27B (batch)](https://ailesson.io/zh/llm-price/model/qwen-qwen3-8-27b-batch) | Qwen | $0.16 | $2.00 | 262,144 | text, image, video | 2026-08-14 |
 | [Qwen: Qwen3.8 27B (TEE)](https://ailesson.io/zh/llm-price/model/qwen-qwen3-8-27b-tee) | Qwen | $0.04 | $1.25 | 262,144 | text, image, video | 2026-08-14 |
 | [Google: Gemini 3.7 Flash](https://ailesson.io/zh/llm-price/model/google-gemini-3-7-flash) | Google | $0.75 | $3.75 | 1,048,576 | text, image, video, file, audio | 2026-08-13 |
@@ -230,7 +231,6 @@
 | [Thinking Machines: Inkling](https://ailesson.io/zh/llm-price/model/thinkingmachines-inkling) | Thinkingmachines | $1.20 | $5.00 | 1,048,576 | text, image, audio | 2026-07-17 |
 | [MoonshotAI: Kimi K3](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3) | Moonshot AI | $0.192 | $15.90 | 1,048,576 | text, image, video | 2026-07-16 |
 | [MoonshotAI: Kimi K3 (batch)](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-batch) | Moonshot AI | $2.28 | $11.40 | 1,048,576 | text, image, video | 2026-07-16 |
-| [MoonshotAI: Kimi K3 (TEE)](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k3-tee) | Moonshot AI | $2.30 | $12.00 | 1,048,576 | text, image, video | 2026-07-16 |
 | [Meta: Muse Spark 1.1](https://ailesson.io/zh/llm-price/model/meta-muse-spark-1-1) | Meta | $1.25 | $4.25 | 1,048,576 | text, image, video, file | 2026-07-16 |
 | [OpenAI: GPT-5.6 Luna Pro](https://ailesson.io/zh/llm-price/model/openai-gpt-5-6-luna-pro) | OpenAI | $0.20 | $1.20 | 1,050,000 | file, image, text | 2026-07-09 |
 | [OpenAI: GPT-5.6 Luna Pro (batch)](https://ailesson.io/zh/llm-price/model/openai-gpt-5-6-luna-pro-batch) | OpenAI | $0.10 | $0.60 | 1,050,000 | file, image, text | 2026-07-09 |
@@ -283,7 +283,6 @@
 | [OpenAI: GPT Mini Latest](https://ailesson.io/zh/llm-price/model/~openai-gpt-mini-latest) | OpenAI | $0.75 | $4.50 | 400,000 | file, image, text | 2026-04-27 |
 | [Google: Gemini Pro Latest](https://ailesson.io/zh/llm-price/model/~google-gemini-pro-latest) | Google | $4.00 | $20.00 | 1,048,576 | audio, file, image, text, video | 2026-04-27 |
 | [MoonshotAI: Kimi Latest](https://ailesson.io/zh/llm-price/model/~moonshotai-kimi-latest) | Moonshot AI | $0.192 | $15.90 | 1,048,576 | text, image, video | 2026-04-27 |
-| [MoonshotAI: Kimi Latest (TEE)](https://ailesson.io/zh/llm-price/model/~moonshotai-kimi-latest-tee) | Moonshot AI | $2.30 | $12.00 | 1,048,576 | text, image, video | 2026-04-27 |
 | [Google: Gemini Flash Latest](https://ailesson.io/zh/llm-price/model/~google-gemini-flash-latest) | Google | $1.50 | $7.50 | 1,048,576 | audio, file, image, text, video | 2026-04-27 |
 | [Anthropic: Claude Sonnet Latest](https://ailesson.io/zh/llm-price/model/~anthropic-claude-sonnet-latest) | Anthropic | $2.00 | $10.00 | 1,000,000 | text, image, file | 2026-04-27 |
 | [Qwen: Qwen3.5 Plus 2026-04-20](https://ailesson.io/zh/llm-price/model/qwen-qwen3-5-plus-20260420) | Qwen | $0.30 | $1.80 | 1,000,000 | text, image, video | 2026-04-27 |
@@ -306,7 +305,7 @@
 | [Z.ai: GLM 5.1 (TEE)](https://ailesson.io/zh/llm-price/model/z-ai-glm-5-1-tee) | Z.ai | $1.25 | $4.00 | 202,752 | text | 2026-04-07 |
 | [Google: Gemma 4 26B A4B](https://ailesson.io/zh/llm-price/model/google-gemma-4-26b-a4b-it) | Google | $0.05625 | $0.16875 | 262,144 | image, text, video | 2026-04-03 |
 | [Google: Gemma 4 26B A4B  (TEE)](https://ailesson.io/zh/llm-price/model/google-gemma-4-26b-a4b-it-tee) | Google | $0.032 | $0.117 | 262,144 | image, text, video | 2026-04-03 |
-| [Google: Gemma 4 31B](https://ailesson.io/zh/llm-price/model/google-gemma-4-31b-it) | Google | $0.089 | $0.148 | 262,144 | image, text, video | 2026-04-02 |
+| [Google: Gemma 4 31B](https://ailesson.io/zh/llm-price/model/google-gemma-4-31b-it) | Google | $0.20 | $0.40 | 262,144 | image, text, video | 2026-04-02 |
 | [Google: Gemma 4 31B (TEE)](https://ailesson.io/zh/llm-price/model/google-gemma-4-31b-it-tee) | Google | $0.096 | $0.296 | 262,144 | image, text, video | 2026-04-02 |
 | [Qwen: Qwen3.6 Plus](https://ailesson.io/zh/llm-price/model/qwen-qwen3-6-plus) | Qwen | $0.325 | $1.95 | 1,000,000 | text, image, video | 2026-04-02 |
 | [Z.ai: GLM 5V Turbo](https://ailesson.io/zh/llm-price/model/z-ai-glm-5v-turbo) | Z.ai | $1.20 | $4.00 | 202,752 | image, text, video | 2026-04-01 |
@@ -349,6 +348,7 @@
 | [Anthropic: Claude Opus 4.6](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-4-6) | Anthropic | $5.00 | $25.00 | 1,000,000 | text, image, file | 2026-02-04 |
 | [Anthropic: Claude Opus 4.6 (batch)](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-4-6-batch) | Anthropic | $2.50 | $12.50 | 1,000,000 | text, image, file | 2026-02-04 |
 | [Qwen: Qwen3 Coder Next](https://ailesson.io/zh/llm-price/model/qwen-qwen3-coder-next) | Qwen | $0.12 | $0.80 | 262,144 | text | 2026-02-04 |
+| [Qwen: Qwen3 Coder Next (TEE)](https://ailesson.io/zh/llm-price/model/qwen-qwen3-coder-next-tee) | Qwen | $0.11 | $0.80 | 262,144 | text | 2026-02-04 |
 | [MoonshotAI: Kimi K2.5](https://ailesson.io/zh/llm-price/model/moonshotai-kimi-k2-5) | Moonshot AI | $0.60 | $3.00 | 262,144 | text, image | 2026-01-27 |
 | [Writer: Palmyra X5](https://ailesson.io/zh/llm-price/model/writer-palmyra-x5) | Writer | $0.60 | $6.00 | 1,040,000 | text | 2026-01-21 |
 | [OpenAI: GPT Audio](https://ailesson.io/zh/llm-price/model/openai-gpt-audio) | OpenAI | $2.50 | $10.00 | 128,000 | text, audio | 2026-01-19 |
@@ -374,6 +374,7 @@
 | [Mistral: Mistral Large 3 2512](https://ailesson.io/zh/llm-price/model/mistralai-mistral-large-2512) | Mistral AI | $0.50 | $1.50 | 262,144 | text, image, file | 2025-12-01 |
 | [Mistral: Mistral Large 3 2512 (batch)](https://ailesson.io/zh/llm-price/model/mistralai-mistral-large-2512-batch) | Mistral AI | $0.25 | $0.75 | 262,144 | text, image, file | 2025-12-01 |
 | [DeepSeek: DeepSeek V3.2](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v3-2) | DeepSeek | $0.26 | $0.38 | 163,840 | text | 2025-12-01 |
+| [DeepSeek: DeepSeek V3.2 (TEE)](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v3-2-tee) | DeepSeek | $0.26 | $0.42 | 163,840 | text | 2025-12-01 |
 | [Anthropic: Claude Opus 4.5](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-4-5) | Anthropic | $5.00 | $25.00 | 200,000 | file, image, text | 2025-11-24 |
 | [Anthropic: Claude Opus 4.5 (batch)](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-4-5-batch) | Anthropic | $2.50 | $12.50 | 200,000 | file, image, text | 2025-11-24 |
 | [Google: Nano Banana Pro (Gemini 3 Pro Image Preview)](https://ailesson.io/zh/llm-price/model/google-gemini-3-pro-image-preview) | Google | $2.00 | $12.00 | 65,536 | image, text | 2025-11-20 |
@@ -389,6 +390,7 @@
 | [Qwen: Qwen3 VL 8B Instruct](https://ailesson.io/zh/llm-price/model/qwen-qwen3-vl-8b-instruct) | Qwen | $0.25 | $0.75 | 262,144 | image, text | 2025-10-14 |
 | [Google: Nano Banana (Gemini 2.5 Flash Image)](https://ailesson.io/zh/llm-price/model/google-gemini-2-5-flash-image) | Google | $0.30 | $2.50 | 32,768 | image, text | 2025-10-07 |
 | [Qwen: Qwen3 VL 30B A3B Instruct](https://ailesson.io/zh/llm-price/model/qwen-qwen3-vl-30b-a3b-instruct) | Qwen | $0.15 | $0.60 | 262,144 | text, image | 2025-10-06 |
+| [Qwen: Qwen3 VL 30B A3B Instruct (TEE)](https://ailesson.io/zh/llm-price/model/qwen-qwen3-vl-30b-a3b-instruct-tee) | Qwen | $0.17 | $0.65 | 262,144 | text, image | 2025-10-06 |
 | [Z.ai: GLM 4.6](https://ailesson.io/zh/llm-price/model/z-ai-glm-4-6) | Z.ai | $0.50 | $2.00 | 202,752 | text | 2025-09-30 |
 | [Anthropic: Claude Sonnet 4.5](https://ailesson.io/zh/llm-price/model/anthropic-claude-sonnet-4-5) | Anthropic | $3.00 | $15.00 | 1,000,000 | text, image, file | 2025-09-29 |
 | [DeepSeek: DeepSeek V3.2 Exp](https://ailesson.io/zh/llm-price/model/deepseek-deepseek-v3-2-exp) | DeepSeek | $0.27 | $0.41 | 163,840 | text | 2025-09-29 |
@@ -404,6 +406,7 @@
 | [OpenAI: GPT-5 Nano](https://ailesson.io/zh/llm-price/model/openai-gpt-5-nano) | OpenAI | $0.05 | $0.40 | 400,000 | text, image, file | 2025-08-07 |
 | [OpenAI: gpt-oss-120b](https://ailesson.io/zh/llm-price/model/openai-gpt-oss-120b) | OpenAI | $0.09 | $0.36 | 131,072 | text | 2025-08-05 |
 | [OpenAI: gpt-oss-120b (batch)](https://ailesson.io/zh/llm-price/model/openai-gpt-oss-120b-batch) | OpenAI | $0.0296 | $0.136 | 131,072 | text | 2025-08-05 |
+| [OpenAI: gpt-oss-120b (TEE)](https://ailesson.io/zh/llm-price/model/openai-gpt-oss-120b-tee) | OpenAI | $0.09 | $0.36 | 131,072 | text | 2025-08-05 |
 | [OpenAI: gpt-oss-20b](https://ailesson.io/zh/llm-price/model/openai-gpt-oss-20b) | OpenAI | $0.03 | $0.13 | 131,072 | text | 2025-08-05 |
 | [OpenAI: gpt-oss-20b (batch)](https://ailesson.io/zh/llm-price/model/openai-gpt-oss-20b-batch) | OpenAI | $0.024 | $0.112 | 131,072 | text | 2025-08-05 |
 | [Anthropic: Claude Opus 4.1](https://ailesson.io/zh/llm-price/model/anthropic-claude-opus-4-1) | Anthropic | $15.00 | $75.00 | 200,000 | image, text, file | 2025-08-05 |
@@ -411,7 +414,8 @@
 | [Mistral: Codestral 2508](https://ailesson.io/zh/llm-price/model/mistralai-codestral-2508) | Mistral AI | $0.30 | $0.90 | 256,000 | text, file | 2025-08-01 |
 | [Mistral: Codestral 2508 (batch)](https://ailesson.io/zh/llm-price/model/mistralai-codestral-2508-batch) | Mistral AI | $0.15 | $0.45 | 256,000 | text, file | 2025-08-01 |
 | [Qwen: Qwen3 Coder 30B A3B Instruct](https://ailesson.io/zh/llm-price/model/qwen-qwen3-coder-30b-a3b-instruct) | Qwen | $0.15 | $0.60 | 262,144 | text | 2025-07-31 |
-| [Qwen: Qwen3 30B A3B Instruct 2507](https://ailesson.io/zh/llm-price/model/qwen-qwen3-30b-a3b-instruct-2507) | Qwen | $0.10 | $0.30 | 262,144 | text | 2025-07-29 |
+| [Qwen: Qwen3 30B A3B Instruct 2507](https://ailesson.io/zh/llm-price/model/qwen-qwen3-30b-a3b-instruct-2507) | Qwen | $0.09 | $0.30 | 262,144 | text | 2025-07-29 |
+| [Qwen: Qwen3 30B A3B Instruct 2507 (TEE)](https://ailesson.io/zh/llm-price/model/qwen-qwen3-30b-a3b-instruct-2507-tee) | Qwen | $0.10 | $0.32 | 262,144 | text | 2025-07-29 |
 | [Z.ai: GLM 4.5 Air](https://ailesson.io/zh/llm-price/model/z-ai-glm-4-5-air) | Z.ai | $0.20 | $1.10 | 131,072 | text | 2025-07-25 |
 | [Qwen: Qwen3 Coder 480B A35B](https://ailesson.io/zh/llm-price/model/qwen-qwen3-coder) | Qwen | $0.30 | $1.00 | 262,144 | text | 2025-07-23 |
 | [ByteDance: UI-TARS 7B](https://ailesson.io/zh/llm-price/model/bytedance-ui-tars-1-5-7b) | Bytedance | $0.10 | $0.20 | 128,000 | image, text | 2025-07-22 |
@@ -442,7 +446,7 @@
 | [Google: Gemma 3 12B](https://ailesson.io/zh/llm-price/model/google-gemma-3-12b-it) | Google | $0.05 | $0.15 | 131,072 | text, image | 2025-03-13 |
 | [Cohere: Command A](https://ailesson.io/zh/llm-price/model/cohere-command-a) | Cohere | $2.50 | $10.00 | 256,000 | text | 2025-03-13 |
 | [Reka Flash 3](https://ailesson.io/zh/llm-price/model/rekaai-reka-flash-3) | Rekaai | $0.10 | $0.20 | 65,536 | text | 2025-03-12 |
-| [Google: Gemma 3 27B](https://ailesson.io/zh/llm-price/model/google-gemma-3-27b-it) | Google | $0.08 | $0.16 | 131,072 | text, image | 2025-03-12 |
+| [Google: Gemma 3 27B](https://ailesson.io/zh/llm-price/model/google-gemma-3-27b-it) | Google | $0.08 | $0.45 | 131,072 | text, image | 2025-03-12 |
 | [TheDrummer: Skyfall 36B V2](https://ailesson.io/zh/llm-price/model/thedrummer-skyfall-36b-v2) | Thedrummer | $0.55 | $0.80 | 32,768 | text | 2025-03-10 |
 | [Perplexity: Sonar Reasoning Pro](https://ailesson.io/zh/llm-price/model/perplexity-sonar-reasoning-pro) | Perplexity | $2.00 | $8.00 | 128,000 | text, image | 2025-03-07 |
 | [Perplexity: Sonar Pro](https://ailesson.io/zh/llm-price/model/perplexity-sonar-pro) | Perplexity | $3.00 | $15.00 | 200,000 | text, image | 2025-03-07 |
@@ -471,6 +475,7 @@
 | [Meta: Llama 3.1 70B Instruct](https://ailesson.io/zh/llm-price/model/meta-llama-llama-3-1-70b-instruct) | Meta | $0.72 | $0.72 | 131,072 | text | 2024-07-23 |
 | [Meta: Llama 3.1 8B Instruct](https://ailesson.io/zh/llm-price/model/meta-llama-llama-3-1-8b-instruct) | Meta | $0.02 | $0.04 | 131,072 | text | 2024-07-23 |
 | [Mistral: Mistral Nemo](https://ailesson.io/zh/llm-price/model/mistralai-mistral-nemo) | Mistral AI | $0.029 | $0.03 | 131,072 | text | 2024-07-19 |
+| [Mistral: Mistral Nemo (TEE)](https://ailesson.io/zh/llm-price/model/mistralai-mistral-nemo-tee) | Mistral AI | $0.03 | $0.03 | 131,072 | text | 2024-07-19 |
 | [OpenAI: GPT-4o-mini](https://ailesson.io/zh/llm-price/model/openai-gpt-4o-mini) | OpenAI | $0.15 | $0.60 | 128,000 | text, image, file | 2024-07-18 |
 | [OpenAI: GPT-4o-mini (2024-07-18)](https://ailesson.io/zh/llm-price/model/openai-gpt-4o-mini-2024-07-18) | OpenAI | $0.15 | $0.60 | 128,000 | text, image, file | 2024-07-18 |
 | [OpenAI: GPT-4o-mini (batch)](https://ailesson.io/zh/llm-price/model/openai-gpt-4o-mini-batch) | OpenAI | $0.075 | $0.30 | 128,000 | text, image, file | 2024-07-18 |
