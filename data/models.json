@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": "https://ailesson.io/llm-price/api/models",
-  "updatedAt": "2026-12-31T10:53:19.383Z",
-  "modelCount": 482,
-  "paidModelCount": 464,
+  "updatedAt": "2027-01-01T11:02:21.994Z",
+  "modelCount": 480,
+  "paidModelCount": 462,
   "models": [
     {
       "id": "~anthropic/claude-fable-latest",
@@ -469,16 +469,18 @@
       "id": "~z-ai/glm-latest:tee",
       "name": "Z.ai: GLM Latest (TEE)",
       "created": 1787151053,
-      "contextLength": 1048576,
+      "contextLength": 262144,
       "inputModalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 0.0000018,
-      "outputPrice": 0.00000575,
-      "maxCompletionTokens": 943718
+      "inputPrice": 0.0000014,
+      "outputPrice": 0.0000044,
+      "maxCompletionTokens": 131072
     },
     {
       "id": "aion-labs/aion-2.0",
@@ -596,8 +598,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.68e-7,
-      "outputPrice": 0.000001403,
+      "inputPrice": 4.09e-7,
+      "outputPrice": 0.000001226,
       "maxCompletionTokens": 131072
     },
     {
@@ -1720,8 +1722,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 5e-8,
-      "outputPrice": 2.4e-7,
+      "inputPrice": 1.3e-7,
+      "outputPrice": 5.9e-7,
       "maxCompletionTokens": 943718
     },
     {
@@ -2197,8 +2199,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-7,
-      "outputPrice": 0.00000375,
+      "inputPrice": 0.0000015,
+      "outputPrice": 0.0000075,
       "maxCompletionTokens": 65536
     },
     {
@@ -2216,8 +2218,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.75e-7,
-      "outputPrice": 0.000001875,
+      "inputPrice": 7.5e-7,
+      "outputPrice": 0.00000375,
       "maxCompletionTokens": 65536
     },
     {
@@ -2235,8 +2237,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 7.5e-7,
-      "outputPrice": 0.00000375,
+      "inputPrice": 0.0000015,
+      "outputPrice": 0.0000075,
       "maxCompletionTokens": 65536
     },
     {
@@ -2254,8 +2256,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.75e-7,
-      "outputPrice": 0.000001875,
+      "inputPrice": 7.5e-7,
+      "outputPrice": 0.00000375,
       "maxCompletionTokens": 65536
     },
     {
@@ -2273,8 +2275,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 8.25e-7,
-      "outputPrice": 0.000004125,
+      "inputPrice": 0.00000165,
+      "outputPrice": 0.00000825,
       "maxCompletionTokens": 65536
     },
     {
@@ -2292,8 +2294,8 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 3.75e-7,
-      "outputPrice": 0.000001875,
+      "inputPrice": 7.5e-7,
+      "outputPrice": 0.00000375,
       "maxCompletionTokens": 65536
     },
     {
@@ -3310,21 +3312,6 @@
       "maxCompletionTokens": 943718
     },
     {
-      "id": "microsoft/phi-4",
-      "name": "Microsoft: Phi 4",
-      "created": 1736489872,
-      "contextLength": 16384,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 7e-8,
-      "outputPrice": 1.4e-7,
-      "maxCompletionTokens": 14745
-    },
-    {
       "id": "minimax/minimax-m2.5",
       "name": "MiniMax: MiniMax M2.5",
       "created": 1770908502,
@@ -3421,38 +3408,6 @@
       "inputPrice": 8e-7,
       "outputPrice": 0.0000031,
       "maxCompletionTokens": 524288
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "name": "Mistral: Codestral 2508",
-      "created": 1754079630,
-      "contextLength": 256000,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 3e-7,
-      "outputPrice": 9e-7,
-      "maxCompletionTokens": 204800
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "name": "Mistral: Codestral 2508 (batch)",
-      "created": 1754079630,
-      "contextLength": 256000,
-      "inputModalities": [
-        "text",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "inputPrice": 1.5e-7,
-      "outputPrice": 4.5e-7,
-      "maxCompletionTokens": 204800
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -5707,9 +5662,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 1.7e-7,
-      "outputPrice": 3.6e-7,
-      "maxCompletionTokens": 65536
+      "inputPrice": 7e-8,
+      "outputPrice": 2e-7,
+      "maxCompletionTokens": 117964
     },
     {
       "id": "openrouter/free",
@@ -6270,9 +6225,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 2.6e-7,
-      "outputPrice": 0.0000026,
-      "maxCompletionTokens": 81920
+      "inputPrice": 1.95e-7,
+      "outputPrice": 0.00000156,
+      "maxCompletionTokens": 65536
     },
     {
       "id": "qwen/qwen3.5-27b:tee",
@@ -6406,9 +6361,9 @@
       "outputModalities": [
         "text"
       ],
-      "inputPrice": 4.5e-7,
+      "inputPrice": 3.2e-7,
       "outputPrice": 0.0000032,
-      "maxCompletionTokens": 32768
+      "maxCompletionTokens": 81920
     },
     {
       "id": "qwen/qwen3.6-27b:tee",
@@ -7947,6 +7902,23 @@
       "inputPrice": 0.0000014,
       "outputPrice": 0.0000044,
       "maxCompletionTokens": 943718
+    },
+    {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "created": 1796186836,
+      "contextLength": 262144,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "inputPrice": 0.0000014,
+      "outputPrice": 0.0000044,
+      "maxCompletionTokens": 131072
     },
     {
       "id": "z-ai/glm-5v-turbo",
